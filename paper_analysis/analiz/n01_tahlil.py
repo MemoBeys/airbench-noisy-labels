@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from scipy import stats
 WS = Path(os.environ.get("DENEY_WS", Path(__file__).resolve().parents[2] / "ws"))
-M = Path(__file__).resolve().parents[2]
+M = Path(__file__).resolve().parents[1]  # paper_analysis/
 def hu(x, d=2): return float(Decimal(f"{float(x):.9f}").quantize(Decimal(1).scaleb(-d), ROUND_HALF_UP))
 def run(v, s):
     L = sorted(glob.glob(str(WS / "runs" / f"*_{v}_s{s}")))

@@ -8,7 +8,7 @@ import glob, json, os, sys
 from pathlib import Path
 import numpy as np, torch
 WS = Path(os.environ.get("DENEY_WS", Path(__file__).resolve().parents[2] / "ws"))
-M = Path(__file__).resolve().parents[2]
+M = Path(__file__).resolve().parents[1]  # paper_analysis/
 def tek(p):
     L = [x for x in glob.glob(str(WS / "runs" / p)) if "-test_" not in x]; assert len(L) == 1, (p, L); return Path(L[0])
 split = json.loads((WS / "data/splits/split_seed0.json").read_text()); tr = np.asarray(split["train_idx"])
