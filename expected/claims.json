@@ -1,0 +1,818 @@
+[
+ {
+  "konum": "T1 bu çalışma TTA2",
+  "makale": "93.92\\,$\\pm$\\,0.14"
+ },
+ {
+  "konum": "T1 bu çalışma TTA'sız",
+  "makale": "93.11\\,$\\pm$\\,0.17"
+ },
+ {
+  "konum": "T1 iç çıpa val",
+  "makale": "93.56\\,$\\pm$\\,0.23"
+ },
+ {
+  "konum": "T1 iç çıpa test",
+  "makale": "93.75\\,$\\pm$\\,0.16"
+ },
+ {
+  "konum": "Rep. metin: 94.01'in altında",
+  "makale": "0.09 puan altında"
+ },
+ {
+  "konum": "T3 val T sym0",
+  "makale": "93.56\\,$\\pm$\\,0.23"
+ },
+ {
+  "konum": "T3 val T sym20",
+  "makale": "91.06\\,$\\pm$\\,0.31"
+ },
+ {
+  "konum": "T3 val T sym40",
+  "makale": "87.43\\,$\\pm$\\,0.12"
+ },
+ {
+  "konum": "T3 val T asym20",
+  "makale": "91.39\\,$\\pm$\\,0.35"
+ },
+ {
+  "konum": "T3 val T asym40",
+  "makale": "85.97\\,$\\pm$\\,0.80"
+ },
+ {
+  "konum": "T3 val T GO",
+  "makale": "88.96\\,$\\pm$\\,0.26"
+ },
+ {
+  "konum": "T3 val H02 sym0 doğr",
+  "makale": "93.15\\,$\\pm$\\,0.26"
+ },
+ {
+  "konum": "T3 val H02 sym0 Δ",
+  "makale": "$-$0.41"
+ },
+ {
+  "konum": "T3 val H02 sym0 p",
+  "makale": "0.104"
+ },
+ {
+  "konum": "T3 val H02 sym20 doğr",
+  "makale": "91.79\\,$\\pm$\\,0.09"
+ },
+ {
+  "konum": "T3 val H02 sym20 Δ",
+  "makale": "$+$0.72"
+ },
+ {
+  "konum": "T3 val H02 sym20 p",
+  "makale": "0.028"
+ },
+ {
+  "konum": "T3 val H02 sym40 doğr",
+  "makale": "89.58\\,$\\pm$\\,0.11"
+ },
+ {
+  "konum": "T3 val H02 sym40 Δ",
+  "makale": "$+$2.15"
+ },
+ {
+  "konum": "T3 val H02 sym40 p",
+  "makale": "$<$0.001"
+ },
+ {
+  "konum": "T3 val H02 asym20 doğr",
+  "makale": "91.93\\,$\\pm$\\,0.31"
+ },
+ {
+  "konum": "T3 val H02 asym20 Δ",
+  "makale": "$+$0.54"
+ },
+ {
+  "konum": "T3 val H02 asym20 p",
+  "makale": "0.104"
+ },
+ {
+  "konum": "T3 val H02 asym40 doğr",
+  "makale": "87.87\\,$\\pm$\\,0.65"
+ },
+ {
+  "konum": "T3 val H02 asym40 Δ",
+  "makale": "$+$1.90"
+ },
+ {
+  "konum": "T3 val H02 asym40 p",
+  "makale": "0.015"
+ },
+ {
+  "konum": "T3 val H02 GO doğr",
+  "makale": "90.29\\,$\\pm$\\,0.23"
+ },
+ {
+  "konum": "T3 val H02 GO Δ",
+  "makale": "$+$1.33"
+ },
+ {
+  "konum": "T3 val H02 GO p",
+  "makale": "$<$0.001"
+ },
+ {
+  "konum": "T3 val H04 sym0 doğr",
+  "makale": "93.28\\,$\\pm$\\,0.26"
+ },
+ {
+  "konum": "T3 val H04 sym0 Δ",
+  "makale": "$-$0.28"
+ },
+ {
+  "konum": "T3 val H04 sym0 p",
+  "makale": "0.259"
+ },
+ {
+  "konum": "T3 val H04 sym20 doğr",
+  "makale": "91.57\\,$\\pm$\\,0.15"
+ },
+ {
+  "konum": "T3 val H04 sym20 Δ",
+  "makale": "$+$0.51"
+ },
+ {
+  "konum": "T3 val H04 sym20 p",
+  "makale": "0.107"
+ },
+ {
+  "konum": "T3 val H04 sym40 doğr",
+  "makale": "89.29\\,$\\pm$\\,0.19"
+ },
+ {
+  "konum": "T3 val H04 sym40 Δ",
+  "makale": "$+$1.86"
+ },
+ {
+  "konum": "T3 val H04 sym40 p",
+  "makale": "$<$0.001"
+ },
+ {
+  "konum": "T3 val H04 asym20 doğr",
+  "makale": "91.81\\,$\\pm$\\,0.22"
+ },
+ {
+  "konum": "T3 val H04 asym20 Δ",
+  "makale": "$+$0.42"
+ },
+ {
+  "konum": "T3 val H04 asym20 p",
+  "makale": "0.152"
+ },
+ {
+  "konum": "T3 val H04 asym40 doğr",
+  "makale": "88.05\\,$\\pm$\\,0.37"
+ },
+ {
+  "konum": "T3 val H04 asym40 Δ",
+  "makale": "$+$2.08"
+ },
+ {
+  "konum": "T3 val H04 asym40 p",
+  "makale": "0.017"
+ },
+ {
+  "konum": "T3 val H04 GO doğr",
+  "makale": "90.18\\,$\\pm$\\,0.08"
+ },
+ {
+  "konum": "T3 val H04 GO Δ",
+  "makale": "$+$1.22"
+ },
+ {
+  "konum": "T3 val H04 GO p",
+  "makale": "$<$0.001"
+ },
+ {
+  "konum": "T3 test T sym0",
+  "makale": "93.75\\,$\\pm$\\,0.16"
+ },
+ {
+  "konum": "T3 test T sym20",
+  "makale": "91.18\\,$\\pm$\\,0.29"
+ },
+ {
+  "konum": "T3 test T sym40",
+  "makale": "88.10\\,$\\pm$\\,0.20"
+ },
+ {
+  "konum": "T3 test T asym20",
+  "makale": "91.72\\,$\\pm$\\,0.13"
+ },
+ {
+  "konum": "T3 test T asym40",
+  "makale": "85.78\\,$\\pm$\\,0.36"
+ },
+ {
+  "konum": "T3 test T GO",
+  "makale": "89.20\\,$\\pm$\\,0.14"
+ },
+ {
+  "konum": "T3 test H02 sym0 doğr",
+  "makale": "93.42\\,$\\pm$\\,0.11"
+ },
+ {
+  "konum": "T3 test H02 sym0 Δ",
+  "makale": "$-$0.33"
+ },
+ {
+  "konum": "T3 test H02 sym0 p",
+  "makale": "0.007"
+ },
+ {
+  "konum": "T3 test H02 sym20 doğr",
+  "makale": "92.28\\,$\\pm$\\,0.04"
+ },
+ {
+  "konum": "T3 test H02 sym20 Δ",
+  "makale": "$+$1.10"
+ },
+ {
+  "konum": "T3 test H02 sym20 p",
+  "makale": "0.004"
+ },
+ {
+  "konum": "T3 test H02 sym40 doğr",
+  "makale": "90.17\\,$\\pm$\\,0.16"
+ },
+ {
+  "konum": "T3 test H02 sym40 Δ",
+  "makale": "$+$2.07"
+ },
+ {
+  "konum": "T3 test H02 sym40 p",
+  "makale": "$<$0.001"
+ },
+ {
+  "konum": "T3 test H02 asym20 doğr",
+  "makale": "92.27\\,$\\pm$\\,0.05"
+ },
+ {
+  "konum": "T3 test H02 asym20 Δ",
+  "makale": "$+$0.55"
+ },
+ {
+  "konum": "T3 test H02 asym20 p",
+  "makale": "0.004"
+ },
+ {
+  "konum": "T3 test H02 asym40 doğr",
+  "makale": "88.21\\,$\\pm$\\,0.44"
+ },
+ {
+  "konum": "T3 test H02 asym40 Δ",
+  "makale": "$+$2.43"
+ },
+ {
+  "konum": "T3 test H02 asym40 p",
+  "makale": "0.001"
+ },
+ {
+  "konum": "T3 test H02 GO doğr",
+  "makale": "90.73\\,$\\pm$\\,0.15"
+ },
+ {
+  "konum": "T3 test H02 GO Δ",
+  "makale": "$+$1.54"
+ },
+ {
+  "konum": "T3 test H02 GO p",
+  "makale": "$<$0.001"
+ },
+ {
+  "konum": "T3 test H04 sym0 doğr",
+  "makale": "93.64\\,$\\pm$\\,0.16"
+ },
+ {
+  "konum": "T3 test H04 sym0 Δ",
+  "makale": "$-$0.11"
+ },
+ {
+  "konum": "T3 test H04 sym0 p",
+  "makale": "0.318"
+ },
+ {
+  "konum": "T3 test H04 sym20 doğr",
+  "makale": "91.87\\,$\\pm$\\,0.12"
+ },
+ {
+  "konum": "T3 test H04 sym20 Δ",
+  "makale": "$+$0.69"
+ },
+ {
+  "konum": "T3 test H04 sym20 p",
+  "makale": "0.026"
+ },
+ {
+  "konum": "T3 test H04 sym40 doğr",
+  "makale": "89.55\\,$\\pm$\\,0.17"
+ },
+ {
+  "konum": "T3 test H04 sym40 Δ",
+  "makale": "$+$1.44"
+ },
+ {
+  "konum": "T3 test H04 sym40 p",
+  "makale": "0.002"
+ },
+ {
+  "konum": "T3 test H04 asym20 doğr",
+  "makale": "92.15\\,$\\pm$\\,0.12"
+ },
+ {
+  "konum": "T3 test H04 asym20 Δ",
+  "makale": "$+$0.44"
+ },
+ {
+  "konum": "T3 test H04 asym20 p",
+  "makale": "0.014"
+ },
+ {
+  "konum": "T3 test H04 asym40 doğr",
+  "makale": "88.41\\,$\\pm$\\,0.53"
+ },
+ {
+  "konum": "T3 test H04 asym40 Δ",
+  "makale": "$+$2.63"
+ },
+ {
+  "konum": "T3 test H04 asym40 p",
+  "makale": "0.003"
+ },
+ {
+  "konum": "T3 test H04 GO doğr",
+  "makale": "90.49\\,$\\pm$\\,0.16"
+ },
+ {
+  "konum": "T3 test H04 GO Δ",
+  "makale": "$+$1.30"
+ },
+ {
+  "konum": "T3 test H04 GO p",
+  "makale": "$<$0.001"
+ },
+ {
+  "konum": "Metin test GO GA H02 (t)",
+  "makale": "[+1.26, +1.82]"
+ },
+ {
+  "konum": "Metin test GO GA H04 (t)",
+  "makale": "[+1.02, +1.58]"
+ },
+ {
+  "konum": "Metin val H04−H02 GO",
+  "makale": "$-0.11$, $p=0.40$/$0.36$"
+ },
+ {
+  "konum": "Metin test H04−H02 GO",
+  "makale": "0.24 puan altında kalır ([$-0.40$, $-0.07$], $p_\\mathrm{eş}=0.016$, $p_\\mathrm{W}=0.042$)"
+ },
+ {
+  "konum": "Metin test H04−H02 sym20/sym40",
+  "makale": "sym20 $-0.41$, sym40 $-0.62$"
+ },
+ {
+  "konum": "Metin test H04−H02 asym40",
+  "makale": "(+0.20, anlamsız)"
+ },
+ {
+  "konum": "T5 ablasyon H04vH02 Δsym0 val/test",
+  "makale": "$+$0.13 & $+$0.22"
+ },
+ {
+  "konum": "T2 8ep sym0",
+  "makale": "93.56\\,$\\pm$\\,0.23"
+ },
+ {
+  "konum": "T2 8ep gap sym40",
+  "makale": "6.13\\,$\\pm$\\,0.11"
+ },
+ {
+  "konum": "T2 8ep gap asym40",
+  "makale": "7.59\\,$\\pm$\\,0.37"
+ },
+ {
+  "konum": "T2 8ep mu sym40",
+  "makale": "5.46\\,$\\pm$\\,0.13"
+ },
+ {
+  "konum": "T2 8ep mu asym40",
+  "makale": "33.63\\,$\\pm$\\,1.02"
+ },
+ {
+  "konum": "T2 8ep süre sym40",
+  "makale": "25.2"
+ },
+ {
+  "konum": "T2 16ep sym0",
+  "makale": "94.00\\,$\\pm$\\,0.18"
+ },
+ {
+  "konum": "T2 16ep gap sym40",
+  "makale": "8.44\\,$\\pm$\\,0.18"
+ },
+ {
+  "konum": "T2 16ep gap asym40",
+  "makale": "12.81\\,$\\pm$\\,0.33"
+ },
+ {
+  "konum": "T2 16ep mu sym40",
+  "makale": "17.60\\,$\\pm$\\,0.63"
+ },
+ {
+  "konum": "T2 16ep mu asym40",
+  "makale": "67.40\\,$\\pm$\\,1.54"
+ },
+ {
+  "konum": "T2 16ep süre sym40",
+  "makale": "49.3"
+ },
+ {
+  "konum": "T2 32ep sym0",
+  "makale": "94.35\\,$\\pm$\\,0.13"
+ },
+ {
+  "konum": "T2 32ep gap sym40",
+  "makale": "14.71\\,$\\pm$\\,0.27"
+ },
+ {
+  "konum": "T2 32ep gap asym40",
+  "makale": "16.60\\,$\\pm$\\,0.35"
+ },
+ {
+  "konum": "T2 32ep mu sym40",
+  "makale": "47.96\\,$\\pm$\\,0.62"
+ },
+ {
+  "konum": "T2 32ep mu asym40",
+  "makale": "95.55\\,$\\pm$\\,0.44"
+ },
+ {
+  "konum": "T2 32ep süre sym40",
+  "makale": "97.6"
+ },
+ {
+  "konum": "Metin E01 32ep Δgap sym40/asym40",
+  "makale": "sym40'ta 8.58, asym40'ta 9.01 puan genişler"
+ },
+ {
+  "konum": "Metin E01 tepe epoch 16",
+  "makale": "16 epoch'ta 12--13"
+ },
+ {
+  "konum": "Metin E01 tepe epoch 32",
+  "makale": "32 epoch'ta 21--24"
+ },
+ {
+  "konum": "Metin E01 tepe değer",
+  "makale": "84.02 ve 81.86"
+ },
+ {
+  "konum": "Metin 8ep son TTA'sız sym40",
+  "makale": "(85.70)"
+ },
+ {
+  "konum": "Metin ezber aralığı sym",
+  "makale": "\\%5.46--6.46"
+ },
+ {
+  "konum": "Metin test kaçak asym40 temel",
+  "makale": "\\%19.32'si"
+ },
+ {
+  "konum": "Eşit maliyet 16ep değerler",
+  "makale": "sym40'ta 85.56'ya, asym40'ta 81.20'ye"
+ },
+ {
+  "konum": "Eşit maliyet fark",
+  "makale": "+4.02 [3.73, 4.29] ve +6.67 [5.93, 7.45]"
+ },
+ {
+  "konum": "Eşit maliyet sym0",
+  "makale": "($-0.85$, Welch"
+ },
+ {
+  "konum": "Maliyet H04 GO",
+  "makale": "3.63"
+ },
+ {
+  "konum": "Maliyet H04 aralık",
+  "makale": "3.45--3.76"
+ },
+ {
+  "konum": "Maliyet H02",
+  "makale": "2.00"
+ },
+ {
+  "konum": "Maliyet oran",
+  "makale": "1.81 katı"
+ },
+ {
+  "konum": "Maliyet E16",
+  "makale": "1.95 kat eğitim süresi"
+ },
+ {
+  "konum": "Temel tek eğitim süresi",
+  "makale": "sym40 koşumlarında ortalama 25.2\\,s"
+ },
+ {
+  "konum": "T4 sym0 değişen/kalan/atılan/kalanH04",
+  "makale": "0.70|0.70|0.72|0.00"
+ },
+ {
+  "konum": "T4 sym0 n_kalan/adım",
+  "makale": "44\\,676|176"
+ },
+ {
+  "konum": "T4 sym20 değişen/kalan/atılan/kalanH04",
+  "makale": "20.71|4.25|21.08|2.16"
+ },
+ {
+  "konum": "T4 sym20 P/R",
+  "makale": "0.868|0.915"
+ },
+ {
+  "konum": "T4 sym20 n_kalan/adım",
+  "makale": "35\\,514|136"
+ },
+ {
+  "konum": "T4 sym40 değişen/kalan/atılan/kalanH04",
+  "makale": "40.57|8.42|40.10|5.74"
+ },
+ {
+  "konum": "T4 sym40 P/R",
+  "makale": "0.912|0.914"
+ },
+ {
+  "konum": "T4 sym40 n_kalan/adım",
+  "makale": "26\\,954|104"
+ },
+ {
+  "konum": "T4 asym20 değişen/kalan/atılan/kalanH04",
+  "makale": "9.31|3.64|10.33|2.21"
+ },
+ {
+  "konum": "T4 asym20 P/R",
+  "makale": "0.776|0.801"
+ },
+ {
+  "konum": "T4 asym20 n_kalan/adım",
+  "makale": "40\\,350|160"
+ },
+ {
+  "konum": "T4 asym40 değişen/kalan/atılan/kalanH04",
+  "makale": "16.55|9.89|18.44|6.30"
+ },
+ {
+  "konum": "T4 asym40 P/R",
+  "makale": "0.806|0.743"
+ },
+ {
+  "konum": "T4 asym40 n_kalan/adım",
+  "makale": "36\\,704|144"
+ },
+ {
+  "konum": "Metin öğretmen gerçek sınıf sym40",
+  "makale": "\\%85.41'inde"
+ },
+ {
+  "konum": "Metin öğretmen gerçek sınıf asym40",
+  "makale": "\\%66.20'sinde"
+ },
+ {
+  "konum": "T7 sym0",
+  "makale": "0.70|7.24|313|3257|32.7|20.0"
+ },
+ {
+  "konum": "T7 sym20",
+  "makale": "4.25|10.05|808|3624|89.7|82.7"
+ },
+ {
+  "konum": "T7 sym40",
+  "makale": "8.42|13.49|1165|3673|93.2|86.4"
+ },
+ {
+  "konum": "T7 asym20",
+  "makale": "3.64|9.48|634|3598|77.3|68.5"
+ },
+ {
+  "konum": "T7 asym40",
+  "makale": "9.89|16.32|1407|4710|76.0|66.8"
+ },
+ {
+  "konum": "Metin D15 sym40",
+  "makale": "4.14 puan örneklem-içi uyumdan, 0.92 puan"
+ },
+ {
+  "konum": "Metin D15 asym40",
+  "makale": "4.15 ve 2.29"
+ },
+ {
+  "konum": "Metin örtüşme",
+  "makale": "sym40'ta \\%93.2'sini, asimetrik koşullarda \\%76--77'sini"
+ },
+ {
+  "konum": "T4 tanı sym40 (tta2)",
+  "makale": "0.980|0.766|13.64"
+ },
+ {
+  "konum": "T4 tanı asym40 (tta2)",
+  "makale": "0.868|0.459|12.10"
+ },
+ {
+  "konum": "Metin nitel oranlar",
+  "makale": "sym40'ta 13.8, asym40'ta 4.4 katıdır"
+ },
+ {
+  "konum": "Metin nitel H04 temiz",
+  "makale": "\\%9.0 ve \\%19.5'i"
+ },
+ {
+  "konum": "asym40 kuş",
+  "makale": "70.14'ten iki yöntemde de 78.2'ye"
+ },
+ {
+  "konum": "asym40 kamyon",
+  "makale": "75.62'den 81.76'ya ve 85.78'e"
+ },
+ {
+  "konum": "asym40 kaçış ort",
+  "makale": "\\%13.59'a ve \\%11.68'e"
+ },
+ {
+  "konum": "asym40 kedi",
+  "makale": "74.12'den 80.34'e"
+ },
+ {
+  "konum": "asym40 kedi>köpek H02",
+  "makale": "\\%17.76'dan \\%11.70'e"
+ },
+ {
+  "konum": "asym40 H04 kaçaklar",
+  "makale": "(\\%13.64 ve \\%14.28)"
+ },
+ {
+  "konum": "T5 H01 ΔGO",
+  "makale": "$+$0.02 (0.905)"
+ },
+ {
+  "konum": "T5 H01 Δboşluk",
+  "makale": "$-$0.22 (0.490)"
+ },
+ {
+  "konum": "H01 sym20/sym40",
+  "makale": "sym20'de doğruluk 0.64 puan düşer"
+ },
+ {
+  "konum": "H01 asym",
+  "makale": "asym20 +0.33, asym40 +0.57"
+ },
+ {
+  "konum": "H01 ezber asym40",
+  "makale": "\\%33.63'ten \\%28.45'e ($-5.18$ puan), asym20'de 3.54 puan; sym40'ta ezber değişmez (+0.22"
+ },
+ {
+  "konum": "H01 ECE",
+  "makale": "0.210'dan 0.025'e"
+ },
+ {
+  "konum": "T5 H03",
+  "makale": "$-$1.30 (0.018)"
+ },
+ {
+  "konum": "H03 GA",
+  "makale": "([$-2.07$, $-0.53$]"
+ },
+ {
+  "konum": "H03 köpek",
+  "makale": "71.2 $\\to$ 41.4"
+ },
+ {
+  "konum": "T5 H05 sym40",
+  "makale": "$-$0.76 (0.001)"
+ },
+ {
+  "konum": "T5 H05 sym0",
+  "makale": "$+$0.08 (0.564)"
+ },
+ {
+  "konum": "H05 vs temel",
+  "makale": "temel reçetenin 1.39 puan üstünde"
+ },
+ {
+  "konum": "H05 sym0 bedel",
+  "makale": "bedeli $-0.33$ puanda"
+ },
+ {
+  "konum": "T5 H05 maliyet",
+  "makale": "2.00"
+ },
+ {
+  "konum": "T5 erken durdurma en büyük",
+  "makale": "$+$0.13\\,$\\pm$\\,0.29"
+ },
+ {
+  "konum": "T5 gürültülü-val seçim sym40",
+  "makale": "$-$0.08\\,$\\pm$\\,0.19"
+ },
+ {
+  "konum": "F4b H02 son epoch",
+  "makale": "88.85'e ulaşır (temel reçete 85.70)"
+ },
+ {
+  "konum": "D01",
+  "makale": "($-0.24$ [$-0.51$, $+0.03$])"
+ },
+ {
+  "konum": "Gürültülü-val H04 ΔGO",
+  "makale": "gürültülü-val ΔGO (+0.29)"
+ },
+ {
+  "konum": "Gürültülü-val H04 p",
+  "makale": "($p_\\mathrm{eş}=0.008$, $p_\\mathrm{W}=0.014$)"
+ },
+ {
+  "konum": "Büzülme sym40 H04",
+  "makale": "sym40'ta 0.49 kat"
+ },
+ {
+  "konum": "H04 asym40 gürültülü-val",
+  "makale": "gürültülü val'de $-0.39$"
+ },
+ {
+  "konum": "T7 sıra sym0",
+  "makale": "T>H04>H02|T>H04>H02|5/5"
+ },
+ {
+  "konum": "T7 sıra sym20",
+  "makale": "H02>H04>T|H02>H04>T|3/5"
+ },
+ {
+  "konum": "T7 sıra sym40",
+  "makale": "H02>H04>T|H02>H04>T|4/5"
+ },
+ {
+  "konum": "T7 sıra asym20",
+  "makale": "H02>H04>T|H04>H02>T|3/5"
+ },
+ {
+  "konum": "T7 sıra asym40",
+  "makale": "H04>H02>T|H02>T>H04|0/5"
+ },
+ {
+  "konum": "T7 sıra GO",
+  "makale": "H02>H04>T|H02>H04>T|3/5"
+ },
+ {
+  "konum": "Özet GO (Faz 4 biçimi)",
+  "makale": "doğruluğunu 1.54 puan artırır (beş tohumun beşinde; \\%95 güven aralığı [+1.26, +1.82])"
+ },
+ {
+  "konum": "5.3 d_z",
+  "makale": "$d_z=6.85$"
+ },
+ {
+  "konum": "Duyarlılık metin",
+  "makale": "0.914'ten 0.766'ya, asym40'ta 0.743'ten 0.459'a"
+ },
+ {
+  "konum": "Eşit maliyet Welch",
+  "makale": "Welch $p<0.001$"
+ },
+ {
+  "konum": "N01 Tartışma ezber",
+  "makale": "ezber 8 epoch'ta \\%20.61'de kaldı, 32 epoch'ta \\%66.41'e çıktı"
+ },
+ {
+  "konum": "N01 Tartışma H02/H04",
+  "makale": "H02 temel reçeteyi 1.41 puan geçti, H04 benzer kazancı (+1.49) 3.49 kat maliyetle"
+ },
+ {
+  "konum": "N01 T-ek worst satırı",
+  "makale": "20.61 [20.20, 21.02] & 84.40 & \\iyi{$+$1.41} [0.91, 1.91] & \\iyi{$+$1.49} [1.05, 1.94] (3.49) & 66.41 [65.98, 66.83]"
+ },
+ {
+  "konum": "N01 T-ek aggre satırı",
+  "makale": "35.38 [34.65, 36.12] & 92.00 & $+$0.02 [$-$0.27, 0.30]"
+ },
+ {
+  "konum": "N01 Ek D p",
+  "makale": "eşleştirilmiş $p=0.0015$, Welch $p<0.001$; beş tohumun beşinde"
+ },
+ {
+  "konum": "N01 Ek D 32-8",
+  "makale": "8 epoch'a göre 8.06 puan düşer"
+ },
+ {
+  "konum": "N01 karar H02 worst",
+  "makale": "sürdürülmüştür"
+ },
+ {
+  "konum": "N01 ezber okuma",
+  "makale": "ön-kayıtlı okuma ara durumdur"
+ }
+]

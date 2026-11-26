@@ -1,0 +1,20 @@
+# uretici: figures/scripts; kanit id'leri: A-TEST-H02-GO-acc, A-TEST-H02-asym20-acc, A-TEST-H02-asym40-acc, A-TEST-H02-sym0-acc, A-TEST-H02-sym20-acc, A-TEST-H02-sym40-acc, A-TEST-H04-GO-acc, A-TEST-H04-asym20-acc, A-TEST-H04-asym40-acc, A-TEST-H04-sym0-acc, A-TEST-H04-sym20-acc, A-TEST-H04-sym40-acc, A-TEST-baseline-GO-acc, A-TEST-baseline-asym20-acc, A-TEST-baseline-asym40-acc, A-TEST-baseline-sym0-acc, A-TEST-baseline-sym20-acc, A-TEST-baseline-sym40-acc, C-TEST-H02vbaseline-GO, C-TEST-H02vbaseline-asym20, C-TEST-H02vbaseline-asym40, C-TEST-H02vbaseline-sym0, C-TEST-H02vbaseline-sym20, C-TEST-H02vbaseline-sym40, C-TEST-H04vbaseline-GO, C-TEST-H04vbaseline-asym20, C-TEST-H04vbaseline-asym40, C-TEST-H04vbaseline-sym0, C-TEST-H04vbaseline-sym20, C-TEST-H04vbaseline-sym40
+x,y,d,acc,dlab,renk
+0,2,0.0,93.75,ref.,0
+1,2,0.0,91.18,ref.,0
+2,2,0.0,88.10,ref.,0
+3,2,0.0,91.72,ref.,0
+4,2,0.0,85.78,ref.,0
+5.2,2,0.0,89.20,ref.,0
+0,1,-0.326,93.42,$-0.33^{\ast}$,-1
+1,1,1.104,92.28,$+1.10^{\ast}$,1
+2,1,2.066,90.17,$+2.07^{\ast}$,1
+3,1,0.55,92.27,$+0.55^{\ast}$,1
+4,1,2.43,88.21,$+2.43^{\ast}$,1
+5.2,1,1.538,90.73,$+1.54^{\ast}$,1
+0,0,-0.106,93.64,$-0.11$,0
+1,0,0.69,91.87,$+0.69^{\ast}$,1
+2,0,1.444,89.55,$+1.44^{\ast}$,1
+3,0,0.438,92.15,$+0.44^{\ast}$,1
+4,0,2.626,88.41,$+2.63^{\ast}$,1
+5.2,0,1.3,90.49,$+1.30^{\ast}$,1

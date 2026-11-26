@@ -1,0 +1,11 @@
+# uretici: figures/scripts; kanit id'leri: A-E01-ep16-asym40-train_fit_noisy, A-E01-ep16-asym40-val_acc, A-E01-ep16-sym0-val_acc, A-E01-ep16-sym40-train_fit_noisy, A-E01-ep16-sym40-val_acc, A-E01-ep32-asym40-train_fit_noisy, A-E01-ep32-asym40-val_acc, A-E01-ep32-sym0-val_acc, A-E01-ep32-sym40-train_fit_noisy, A-E01-ep32-sym40-val_acc, A-E01-ep8-asym40-train_fit_noisy, A-E01-ep8-asym40-val_acc, A-E01-ep8-sym0-val_acc, A-E01-ep8-sym40-train_fit_noisy, A-E01-ep8-sym40-val_acc
+kosul,epoch,acc_ort,acc_std,ez_ort,ez_std
+sym0,8,93.56,0.2289,nan,nan
+sym0,16,94.004,0.183,nan,nan
+sym0,32,94.352,0.1316,nan,nan
+sym40,8,87.432,0.1171,5.4578,0.1294
+sym40,16,85.564,0.3462,17.5989,0.627
+sym40,32,79.644,0.5796,47.9633,0.6225
+asym40,8,85.968,0.8013,33.6311,1.0249
+asym40,16,81.196,0.7056,67.4022,1.5413
+asym40,32,77.748,0.772,95.5467,0.4378

@@ -1,0 +1,271 @@
+# sira	varyant	seed	ebeveyn(varyant_sSEED)	komut — ws/ kökünden, makaledeki koşumların özgün sırasıyla
+000	baseline-rep	0		python scripts/rakip_kos.py --mod rep --seed 0 --run-dir runs/20261008-233743_baseline-rep_s0
+001	baseline-rep	1		python scripts/rakip_kos.py --mod rep --seed 1 --run-dir runs/20261008-233858_baseline-rep_s1
+002	baseline-rep	2		python scripts/rakip_kos.py --mod rep --seed 2 --run-dir runs/20261008-234012_baseline-rep_s2
+003	baseline-rep	3		python scripts/rakip_kos.py --mod rep --seed 3 --run-dir runs/20261008-234125_baseline-rep_s3
+004	baseline-rep	4		python scripts/rakip_kos.py --mod rep --seed 4 --run-dir runs/20261008-234239_baseline-rep_s4
+005	baseline-sym0	0		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 0 --run-dir runs/20261008-234353_baseline-sym0_s0
+006	baseline-sym0	1		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 1 --run-dir runs/20261008-234508_baseline-sym0_s1
+007	baseline-sym0	2		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 2 --run-dir runs/20261008-234623_baseline-sym0_s2
+008	baseline-sym0	3		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 3 --run-dir runs/20261008-234739_baseline-sym0_s3
+009	baseline-sym0	4		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 4 --run-dir runs/20261008-234855_baseline-sym0_s4
+010	baseline-sym10	0		python scripts/rakip_kos.py --mod gurultu --kosul sym10 --seed 0 --run-dir runs/20261008-235010_baseline-sym10_s0
+011	baseline-sym10	1		python scripts/rakip_kos.py --mod gurultu --kosul sym10 --seed 1 --run-dir runs/20261008-235125_baseline-sym10_s1
+012	baseline-sym10	2		python scripts/rakip_kos.py --mod gurultu --kosul sym10 --seed 2 --run-dir runs/20261008-235241_baseline-sym10_s2
+013	baseline-sym10	3		python scripts/rakip_kos.py --mod gurultu --kosul sym10 --seed 3 --run-dir runs/20261008-235356_baseline-sym10_s3
+014	baseline-sym10	4		python scripts/rakip_kos.py --mod gurultu --kosul sym10 --seed 4 --run-dir runs/20261008-235512_baseline-sym10_s4
+015	baseline-sym20	0		python scripts/rakip_kos.py --mod gurultu --kosul sym20 --seed 0 --run-dir runs/20261008-235628_baseline-sym20_s0
+016	baseline-sym20	1		python scripts/rakip_kos.py --mod gurultu --kosul sym20 --seed 1 --run-dir runs/20261008-235743_baseline-sym20_s1
+017	baseline-sym20	2		python scripts/rakip_kos.py --mod gurultu --kosul sym20 --seed 2 --run-dir runs/20261008-235859_baseline-sym20_s2
+018	baseline-sym20	3		python scripts/rakip_kos.py --mod gurultu --kosul sym20 --seed 3 --run-dir runs/20261009-000014_baseline-sym20_s3
+019	baseline-sym20	4		python scripts/rakip_kos.py --mod gurultu --kosul sym20 --seed 4 --run-dir runs/20261009-000130_baseline-sym20_s4
+020	baseline-sym40	0		python scripts/rakip_kos.py --mod gurultu --kosul sym40 --seed 0 --run-dir runs/20261009-000245_baseline-sym40_s0
+021	baseline-sym40	1		python scripts/rakip_kos.py --mod gurultu --kosul sym40 --seed 1 --run-dir runs/20261009-000400_baseline-sym40_s1
+022	baseline-sym40	2		python scripts/rakip_kos.py --mod gurultu --kosul sym40 --seed 2 --run-dir runs/20261009-000516_baseline-sym40_s2
+023	baseline-sym40	3		python scripts/rakip_kos.py --mod gurultu --kosul sym40 --seed 3 --run-dir runs/20261009-000631_baseline-sym40_s3
+024	baseline-sym40	4		python scripts/rakip_kos.py --mod gurultu --kosul sym40 --seed 4 --run-dir runs/20261009-000746_baseline-sym40_s4
+025	baseline-asym20	0		python scripts/rakip_kos.py --mod gurultu --kosul asym20 --seed 0 --run-dir runs/20261009-000902_baseline-asym20_s0
+026	baseline-asym20	1		python scripts/rakip_kos.py --mod gurultu --kosul asym20 --seed 1 --run-dir runs/20261009-001017_baseline-asym20_s1
+027	baseline-asym20	2		python scripts/rakip_kos.py --mod gurultu --kosul asym20 --seed 2 --run-dir runs/20261009-001132_baseline-asym20_s2
+028	baseline-asym20	3		python scripts/rakip_kos.py --mod gurultu --kosul asym20 --seed 3 --run-dir runs/20261009-001248_baseline-asym20_s3
+029	baseline-asym20	4		python scripts/rakip_kos.py --mod gurultu --kosul asym20 --seed 4 --run-dir runs/20261009-001403_baseline-asym20_s4
+030	baseline-asym40	0		python scripts/rakip_kos.py --mod gurultu --kosul asym40 --seed 0 --run-dir runs/20261009-001519_baseline-asym40_s0
+031	baseline-asym40	1		python scripts/rakip_kos.py --mod gurultu --kosul asym40 --seed 1 --run-dir runs/20261009-001634_baseline-asym40_s1
+032	baseline-asym40	2		python scripts/rakip_kos.py --mod gurultu --kosul asym40 --seed 2 --run-dir runs/20261009-001750_baseline-asym40_s2
+033	baseline-asym40	3		python scripts/rakip_kos.py --mod gurultu --kosul asym40 --seed 3 --run-dir runs/20261009-001905_baseline-asym40_s3
+034	baseline-asym40	4		python scripts/rakip_kos.py --mod gurultu --kosul asym40 --seed 4 --run-dir runs/20261009-002021_baseline-asym40_s4
+035	h01-ls0-sym0	0	baseline-sym0_s0	python varyantlar/h01-ls0/kos.py --kosul sym0 --seed 0 --run-dir runs/20261009-010315_h01-ls0-sym0_s0
+036	h01-ls0-sym0	1	baseline-sym0_s1	python varyantlar/h01-ls0/kos.py --kosul sym0 --seed 1 --run-dir runs/20261009-010431_h01-ls0-sym0_s1
+037	h01-ls0-sym0	2	baseline-sym0_s2	python varyantlar/h01-ls0/kos.py --kosul sym0 --seed 2 --run-dir runs/20261009-010547_h01-ls0-sym0_s2
+038	h01-ls0-sym0	3	baseline-sym0_s3	python varyantlar/h01-ls0/kos.py --kosul sym0 --seed 3 --run-dir runs/20261009-010703_h01-ls0-sym0_s3
+039	h01-ls0-sym0	4	baseline-sym0_s4	python varyantlar/h01-ls0/kos.py --kosul sym0 --seed 4 --run-dir runs/20261009-010819_h01-ls0-sym0_s4
+040	h01-ls0-sym20	0	baseline-sym20_s0	python varyantlar/h01-ls0/kos.py --kosul sym20 --seed 0 --run-dir runs/20261009-010935_h01-ls0-sym20_s0
+041	h01-ls0-sym20	1	baseline-sym20_s1	python varyantlar/h01-ls0/kos.py --kosul sym20 --seed 1 --run-dir runs/20261009-011051_h01-ls0-sym20_s1
+042	h01-ls0-sym20	2	baseline-sym20_s2	python varyantlar/h01-ls0/kos.py --kosul sym20 --seed 2 --run-dir runs/20261009-011207_h01-ls0-sym20_s2
+043	h01-ls0-sym20	3	baseline-sym20_s3	python varyantlar/h01-ls0/kos.py --kosul sym20 --seed 3 --run-dir runs/20261009-011323_h01-ls0-sym20_s3
+044	h01-ls0-sym20	4	baseline-sym20_s4	python varyantlar/h01-ls0/kos.py --kosul sym20 --seed 4 --run-dir runs/20261009-011439_h01-ls0-sym20_s4
+045	h01-ls0-sym40	0	baseline-sym40_s0	python varyantlar/h01-ls0/kos.py --kosul sym40 --seed 0 --run-dir runs/20261009-011555_h01-ls0-sym40_s0
+046	h01-ls0-sym40	1	baseline-sym40_s1	python varyantlar/h01-ls0/kos.py --kosul sym40 --seed 1 --run-dir runs/20261009-011712_h01-ls0-sym40_s1
+047	h01-ls0-sym40	2	baseline-sym40_s2	python varyantlar/h01-ls0/kos.py --kosul sym40 --seed 2 --run-dir runs/20261009-011828_h01-ls0-sym40_s2
+048	h01-ls0-sym40	3	baseline-sym40_s3	python varyantlar/h01-ls0/kos.py --kosul sym40 --seed 3 --run-dir runs/20261009-011944_h01-ls0-sym40_s3
+049	h01-ls0-sym40	4	baseline-sym40_s4	python varyantlar/h01-ls0/kos.py --kosul sym40 --seed 4 --run-dir runs/20261009-012100_h01-ls0-sym40_s4
+050	h01-ls0-asym20	0	baseline-asym20_s0	python varyantlar/h01-ls0/kos.py --kosul asym20 --seed 0 --run-dir runs/20261009-012215_h01-ls0-asym20_s0
+051	h01-ls0-asym20	1	baseline-asym20_s1	python varyantlar/h01-ls0/kos.py --kosul asym20 --seed 1 --run-dir runs/20261009-012331_h01-ls0-asym20_s1
+052	h01-ls0-asym20	2	baseline-asym20_s2	python varyantlar/h01-ls0/kos.py --kosul asym20 --seed 2 --run-dir runs/20261009-012447_h01-ls0-asym20_s2
+053	h01-ls0-asym20	3	baseline-asym20_s3	python varyantlar/h01-ls0/kos.py --kosul asym20 --seed 3 --run-dir runs/20261009-012603_h01-ls0-asym20_s3
+054	h01-ls0-asym20	4	baseline-asym20_s4	python varyantlar/h01-ls0/kos.py --kosul asym20 --seed 4 --run-dir runs/20261009-012719_h01-ls0-asym20_s4
+055	h01-ls0-asym40	0	baseline-asym40_s0	python varyantlar/h01-ls0/kos.py --kosul asym40 --seed 0 --run-dir runs/20261009-012836_h01-ls0-asym40_s0
+056	h01-ls0-asym40	1	baseline-asym40_s1	python varyantlar/h01-ls0/kos.py --kosul asym40 --seed 1 --run-dir runs/20261009-012951_h01-ls0-asym40_s1
+057	h01-ls0-asym40	2	baseline-asym40_s2	python varyantlar/h01-ls0/kos.py --kosul asym40 --seed 2 --run-dir runs/20261009-013108_h01-ls0-asym40_s2
+058	h01-ls0-asym40	3	baseline-asym40_s3	python varyantlar/h01-ls0/kos.py --kosul asym40 --seed 3 --run-dir runs/20261009-013224_h01-ls0-asym40_s3
+059	h01-ls0-asym40	4	baseline-asym40_s4	python varyantlar/h01-ls0/kos.py --kosul asym40 --seed 4 --run-dir runs/20261009-013340_h01-ls0-asym40_s4
+060	h02-relabel-sym40	0	baseline-sym40_s0	python varyantlar/h02-relabel/kos.py --kosul sym40 --seed 0 --run-dir runs/20261009-013456_h02-relabel-sym40_s0
+061	h02-relabel-sym40	1	baseline-sym40_s1	python varyantlar/h02-relabel/kos.py --kosul sym40 --seed 1 --run-dir runs/20261009-013612_h02-relabel-sym40_s1
+062	h02-relabel-sym40	2	baseline-sym40_s2	python varyantlar/h02-relabel/kos.py --kosul sym40 --seed 2 --run-dir runs/20261009-013728_h02-relabel-sym40_s2
+063	h02-relabel-sym40	3	baseline-sym40_s3	python varyantlar/h02-relabel/kos.py --kosul sym40 --seed 3 --run-dir runs/20261009-013845_h02-relabel-sym40_s3
+064	h02-relabel-sym40	4	baseline-sym40_s4	python varyantlar/h02-relabel/kos.py --kosul sym40 --seed 4 --run-dir runs/20261009-014001_h02-relabel-sym40_s4
+065	h02-relabel-sym0	0	baseline-sym0_s0	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 0 --run-dir runs/20261009-014135_h02-relabel-sym0_s0
+066	h02-relabel-sym0	1	baseline-sym0_s1	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 1 --run-dir runs/20261009-014253_h02-relabel-sym0_s1
+067	h02-relabel-sym0	2	baseline-sym0_s2	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 2 --run-dir runs/20261009-014409_h02-relabel-sym0_s2
+068	h02-relabel-sym0	3	baseline-sym0_s3	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 3 --run-dir runs/20261009-014525_h02-relabel-sym0_s3
+069	h02-relabel-sym0	4	baseline-sym0_s4	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 4 --run-dir runs/20261009-014641_h02-relabel-sym0_s4
+070	h02-relabel-asym40	0	baseline-asym40_s0	python varyantlar/h02-relabel/kos.py --kosul asym40 --seed 0 --run-dir runs/20261009-014757_h02-relabel-asym40_s0
+071	h02-relabel-asym40	1	baseline-asym40_s1	python varyantlar/h02-relabel/kos.py --kosul asym40 --seed 1 --run-dir runs/20261009-014913_h02-relabel-asym40_s1
+072	h02-relabel-asym40	2	baseline-asym40_s2	python varyantlar/h02-relabel/kos.py --kosul asym40 --seed 2 --run-dir runs/20261009-015028_h02-relabel-asym40_s2
+073	h02-relabel-asym40	3	baseline-asym40_s3	python varyantlar/h02-relabel/kos.py --kosul asym40 --seed 3 --run-dir runs/20261009-015145_h02-relabel-asym40_s3
+074	h02-relabel-asym40	4	baseline-asym40_s4	python varyantlar/h02-relabel/kos.py --kosul asym40 --seed 4 --run-dir runs/20261009-015301_h02-relabel-asym40_s4
+075	h02-relabel-sym20	0	baseline-sym20_s0	python varyantlar/h02-relabel/kos.py --kosul sym20 --seed 0 --run-dir runs/20261009-015417_h02-relabel-sym20_s0
+076	h02-relabel-sym20	1	baseline-sym20_s1	python varyantlar/h02-relabel/kos.py --kosul sym20 --seed 1 --run-dir runs/20261009-015533_h02-relabel-sym20_s1
+077	h02-relabel-sym20	2	baseline-sym20_s2	python varyantlar/h02-relabel/kos.py --kosul sym20 --seed 2 --run-dir runs/20261009-015649_h02-relabel-sym20_s2
+078	h02-relabel-sym20	3	baseline-sym20_s3	python varyantlar/h02-relabel/kos.py --kosul sym20 --seed 3 --run-dir runs/20261009-015805_h02-relabel-sym20_s3
+079	h02-relabel-sym20	4	baseline-sym20_s4	python varyantlar/h02-relabel/kos.py --kosul sym20 --seed 4 --run-dir runs/20261009-015921_h02-relabel-sym20_s4
+080	h02-relabel-asym20	0	baseline-asym20_s0	python varyantlar/h02-relabel/kos.py --kosul asym20 --seed 0 --run-dir runs/20261009-020037_h02-relabel-asym20_s0
+081	h02-relabel-asym20	1	baseline-asym20_s1	python varyantlar/h02-relabel/kos.py --kosul asym20 --seed 1 --run-dir runs/20261009-020154_h02-relabel-asym20_s1
+082	h02-relabel-asym20	2	baseline-asym20_s2	python varyantlar/h02-relabel/kos.py --kosul asym20 --seed 2 --run-dir runs/20261009-020310_h02-relabel-asym20_s2
+083	h02-relabel-asym20	3	baseline-asym20_s3	python varyantlar/h02-relabel/kos.py --kosul asym20 --seed 3 --run-dir runs/20261009-020426_h02-relabel-asym20_s3
+084	h02-relabel-asym20	4	baseline-asym20_s4	python varyantlar/h02-relabel/kos.py --kosul asym20 --seed 4 --run-dir runs/20261009-020542_h02-relabel-asym20_s4
+085	h03-fwdT-asym40	0	baseline-asym40_s0	python varyantlar/h03-fwdT/kos.py --kosul asym40 --seed 0 --run-dir runs/20261009-020658_h03-fwdT-asym40_s0
+086	h03-fwdT-asym40	1	baseline-asym40_s1	python varyantlar/h03-fwdT/kos.py --kosul asym40 --seed 1 --run-dir runs/20261009-020815_h03-fwdT-asym40_s1
+087	h03-fwdT-asym40	2	baseline-asym40_s2	python varyantlar/h03-fwdT/kos.py --kosul asym40 --seed 2 --run-dir runs/20261009-020930_h03-fwdT-asym40_s2
+088	h03-fwdT-asym40	3	baseline-asym40_s3	python varyantlar/h03-fwdT/kos.py --kosul asym40 --seed 3 --run-dir runs/20261009-021046_h03-fwdT-asym40_s3
+089	h03-fwdT-asym40	4	baseline-asym40_s4	python varyantlar/h03-fwdT/kos.py --kosul asym40 --seed 4 --run-dir runs/20261009-021203_h03-fwdT-asym40_s4
+090	h04-cleanlab-sym40	0	baseline-sym40_s0	python varyantlar/h04-cleanlab/kos.py --kosul sym40 --seed 0 --run-dir runs/20261009-030704_h04-cleanlab-sym40_s0
+091	h04-cleanlab-sym40	1	baseline-sym40_s1	python varyantlar/h04-cleanlab/kos.py --kosul sym40 --seed 1 --run-dir runs/20261009-030931_h04-cleanlab-sym40_s1
+092	h04-cleanlab-sym40	2	baseline-sym40_s2	python varyantlar/h04-cleanlab/kos.py --kosul sym40 --seed 2 --run-dir runs/20261009-031157_h04-cleanlab-sym40_s2
+093	h04-cleanlab-sym40	3	baseline-sym40_s3	python varyantlar/h04-cleanlab/kos.py --kosul sym40 --seed 3 --run-dir runs/20261009-031424_h04-cleanlab-sym40_s3
+094	h04-cleanlab-sym40	4	baseline-sym40_s4	python varyantlar/h04-cleanlab/kos.py --kosul sym40 --seed 4 --run-dir runs/20261009-031651_h04-cleanlab-sym40_s4
+095	h05-softrelabel-sym0	0	h02-relabel-sym0_s0	python varyantlar/h05-softrelabel/kos.py --kosul sym0 --seed 0 --run-dir runs/20261009-031918_h05-softrelabel-sym0_s0
+096	h05-softrelabel-sym0	1	h02-relabel-sym0_s1	python varyantlar/h05-softrelabel/kos.py --kosul sym0 --seed 1 --run-dir runs/20261009-032034_h05-softrelabel-sym0_s1
+097	h05-softrelabel-sym0	2	h02-relabel-sym0_s2	python varyantlar/h05-softrelabel/kos.py --kosul sym0 --seed 2 --run-dir runs/20261009-032150_h05-softrelabel-sym0_s2
+098	h05-softrelabel-sym0	3	h02-relabel-sym0_s3	python varyantlar/h05-softrelabel/kos.py --kosul sym0 --seed 3 --run-dir runs/20261009-032306_h05-softrelabel-sym0_s3
+099	h05-softrelabel-sym0	4	h02-relabel-sym0_s4	python varyantlar/h05-softrelabel/kos.py --kosul sym0 --seed 4 --run-dir runs/20261009-032422_h05-softrelabel-sym0_s4
+100	h05-softrelabel-sym40	0	h02-relabel-sym40_s0	python varyantlar/h05-softrelabel/kos.py --kosul sym40 --seed 0 --run-dir runs/20261009-032538_h05-softrelabel-sym40_s0
+101	h05-softrelabel-sym40	1	h02-relabel-sym40_s1	python varyantlar/h05-softrelabel/kos.py --kosul sym40 --seed 1 --run-dir runs/20261009-032655_h05-softrelabel-sym40_s1
+102	h05-softrelabel-sym40	2	h02-relabel-sym40_s2	python varyantlar/h05-softrelabel/kos.py --kosul sym40 --seed 2 --run-dir runs/20261009-032811_h05-softrelabel-sym40_s2
+103	h05-softrelabel-sym40	3	h02-relabel-sym40_s3	python varyantlar/h05-softrelabel/kos.py --kosul sym40 --seed 3 --run-dir runs/20261009-032927_h05-softrelabel-sym40_s3
+104	h05-softrelabel-sym40	4	h02-relabel-sym40_s4	python varyantlar/h05-softrelabel/kos.py --kosul sym40 --seed 4 --run-dir runs/20261009-033043_h05-softrelabel-sym40_s4
+105	baseline-sym0	5		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 5 --run-dir runs/20261009-033200_baseline-sym0_s5
+106	baseline-sym0	6		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 6 --run-dir runs/20261009-033315_baseline-sym0_s6
+107	baseline-sym0	7		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 7 --run-dir runs/20261009-033431_baseline-sym0_s7
+108	baseline-sym0	8		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 8 --run-dir runs/20261009-033546_baseline-sym0_s8
+109	baseline-sym0	9		python scripts/rakip_kos.py --mod gurultu --kosul sym0 --seed 9 --run-dir runs/20261009-033701_baseline-sym0_s9
+110	h02-relabel-sym0	5	runs/*_baseline-sym0_s5 (tur2 aşama 3, bu satırdan önce koşar)	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 5 --run-dir runs/20261009-033817_h02-relabel-sym0_s5
+111	h02-relabel-sym0	6	runs/*_baseline-sym0_s6 (tur2 aşama 3, bu satırdan önce koşar)	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 6 --run-dir runs/20261009-033933_h02-relabel-sym0_s6
+112	h02-relabel-sym0	7	runs/*_baseline-sym0_s7 (tur2 aşama 3, bu satırdan önce koşar)	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 7 --run-dir runs/20261009-034049_h02-relabel-sym0_s7
+113	h02-relabel-sym0	8	runs/*_baseline-sym0_s8 (tur2 aşama 3, bu satırdan önce koşar)	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 8 --run-dir runs/20261009-034206_h02-relabel-sym0_s8
+114	h02-relabel-sym0	9	runs/*_baseline-sym0_s9 (tur2 aşama 3, bu satırdan önce koşar)	python varyantlar/h02-relabel/kos.py --kosul sym0 --seed 9 --run-dir runs/20261009-034322_h02-relabel-sym0_s9
+115	h04-cleanlab-sym0	0	baseline-sym0_s0	python varyantlar/h04-cleanlab/kos.py --kosul sym0 --seed 0 --run-dir runs/20261009-034455_h04-cleanlab-sym0_s0
+116	h04-cleanlab-sym0	1	baseline-sym0_s1	python varyantlar/h04-cleanlab/kos.py --kosul sym0 --seed 1 --run-dir runs/20261009-034733_h04-cleanlab-sym0_s1
+117	h04-cleanlab-sym0	2	baseline-sym0_s2	python varyantlar/h04-cleanlab/kos.py --kosul sym0 --seed 2 --run-dir runs/20261009-035010_h04-cleanlab-sym0_s2
+118	h04-cleanlab-sym0	3	baseline-sym0_s3	python varyantlar/h04-cleanlab/kos.py --kosul sym0 --seed 3 --run-dir runs/20261009-035246_h04-cleanlab-sym0_s3
+119	h04-cleanlab-sym0	4	baseline-sym0_s4	python varyantlar/h04-cleanlab/kos.py --kosul sym0 --seed 4 --run-dir runs/20261009-035523_h04-cleanlab-sym0_s4
+120	h04-cleanlab-asym40	0	baseline-asym40_s0	python varyantlar/h04-cleanlab/kos.py --kosul asym40 --seed 0 --run-dir runs/20261009-035800_h04-cleanlab-asym40_s0
+121	h04-cleanlab-asym40	1	baseline-asym40_s1	python varyantlar/h04-cleanlab/kos.py --kosul asym40 --seed 1 --run-dir runs/20261009-040032_h04-cleanlab-asym40_s1
+122	h04-cleanlab-asym40	2	baseline-asym40_s2	python varyantlar/h04-cleanlab/kos.py --kosul asym40 --seed 2 --run-dir runs/20261009-040304_h04-cleanlab-asym40_s2
+123	h04-cleanlab-asym40	3	baseline-asym40_s3	python varyantlar/h04-cleanlab/kos.py --kosul asym40 --seed 3 --run-dir runs/20261009-040536_h04-cleanlab-asym40_s3
+124	h04-cleanlab-asym40	4	baseline-asym40_s4	python varyantlar/h04-cleanlab/kos.py --kosul asym40 --seed 4 --run-dir runs/20261009-040808_h04-cleanlab-asym40_s4
+125	h04-cleanlab-sym20	0	baseline-sym20_s0	python varyantlar/h04-cleanlab/kos.py --kosul sym20 --seed 0 --run-dir runs/20261009-041041_h04-cleanlab-sym20_s0
+126	h04-cleanlab-sym20	1	baseline-sym20_s1	python varyantlar/h04-cleanlab/kos.py --kosul sym20 --seed 1 --run-dir runs/20261009-041312_h04-cleanlab-sym20_s1
+127	h04-cleanlab-sym20	2	baseline-sym20_s2	python varyantlar/h04-cleanlab/kos.py --kosul sym20 --seed 2 --run-dir runs/20261009-041543_h04-cleanlab-sym20_s2
+128	h04-cleanlab-sym20	3	baseline-sym20_s3	python varyantlar/h04-cleanlab/kos.py --kosul sym20 --seed 3 --run-dir runs/20261009-041813_h04-cleanlab-sym20_s3
+129	h04-cleanlab-sym20	4	baseline-sym20_s4	python varyantlar/h04-cleanlab/kos.py --kosul sym20 --seed 4 --run-dir runs/20261009-042045_h04-cleanlab-sym20_s4
+130	h04-cleanlab-asym20	0	baseline-asym20_s0	python varyantlar/h04-cleanlab/kos.py --kosul asym20 --seed 0 --run-dir runs/20261009-042316_h04-cleanlab-asym20_s0
+131	h04-cleanlab-asym20	1	baseline-asym20_s1	python varyantlar/h04-cleanlab/kos.py --kosul asym20 --seed 1 --run-dir runs/20261009-042550_h04-cleanlab-asym20_s1
+132	h04-cleanlab-asym20	2	baseline-asym20_s2	python varyantlar/h04-cleanlab/kos.py --kosul asym20 --seed 2 --run-dir runs/20261009-042825_h04-cleanlab-asym20_s2
+133	h04-cleanlab-asym20	3	baseline-asym20_s3	python varyantlar/h04-cleanlab/kos.py --kosul asym20 --seed 3 --run-dir runs/20261009-043100_h04-cleanlab-asym20_s3
+134	h04-cleanlab-asym20	4	baseline-asym20_s4	python varyantlar/h04-cleanlab/kos.py --kosul asym20 --seed 4 --run-dir runs/20261009-043334_h04-cleanlab-asym20_s4
+135	baseline-sym0-test	0	baseline-sym0_s0	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym0 --seed 0 --run-dir runs/20261009-051001_baseline-sym0-test_s0
+136	baseline-sym0-test	1	baseline-sym0_s1	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym0 --seed 1 --run-dir runs/20261009-051001_baseline-sym0-test_s1
+137	baseline-sym0-test	2	baseline-sym0_s2	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym0 --seed 2 --run-dir runs/20261009-051001_baseline-sym0-test_s2
+138	baseline-sym0-test	3	baseline-sym0_s3	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym0 --seed 3 --run-dir runs/20261009-051001_baseline-sym0-test_s3
+139	baseline-sym0-test	4	baseline-sym0_s4	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym0 --seed 4 --run-dir runs/20261009-051001_baseline-sym0-test_s4
+140	baseline-sym20-test	0	baseline-sym20_s0	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym20 --seed 0 --run-dir runs/20261009-051340_baseline-sym20-test_s0
+141	baseline-sym20-test	1	baseline-sym20_s1	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym20 --seed 1 --run-dir runs/20261009-051341_baseline-sym20-test_s1
+142	baseline-sym20-test	2	baseline-sym20_s2	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym20 --seed 2 --run-dir runs/20261009-051341_baseline-sym20-test_s2
+143	baseline-sym20-test	3	baseline-sym20_s3	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym20 --seed 3 --run-dir runs/20261009-051341_baseline-sym20-test_s3
+144	baseline-sym20-test	4	baseline-sym20_s4	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym20 --seed 4 --run-dir runs/20261009-051341_baseline-sym20-test_s4
+145	baseline-sym40-test	0	baseline-sym40_s0	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym40 --seed 0 --run-dir runs/20261009-051720_baseline-sym40-test_s0
+146	baseline-sym40-test	1	baseline-sym40_s1	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym40 --seed 1 --run-dir runs/20261009-051720_baseline-sym40-test_s1
+147	baseline-sym40-test	2	baseline-sym40_s2	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym40 --seed 2 --run-dir runs/20261009-051721_baseline-sym40-test_s2
+148	baseline-sym40-test	3	baseline-sym40_s3	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym40 --seed 3 --run-dir runs/20261009-051721_baseline-sym40-test_s3
+149	baseline-sym40-test	4	baseline-sym40_s4	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul sym40 --seed 4 --run-dir runs/20261009-051721_baseline-sym40-test_s4
+150	baseline-asym20-test	0	baseline-asym20_s0	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym20 --seed 0 --run-dir runs/20261009-052100_baseline-asym20-test_s0
+151	baseline-asym20-test	1	baseline-asym20_s1	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym20 --seed 1 --run-dir runs/20261009-052100_baseline-asym20-test_s1
+152	baseline-asym20-test	2	baseline-asym20_s2	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym20 --seed 2 --run-dir runs/20261009-052100_baseline-asym20-test_s2
+153	baseline-asym20-test	3	baseline-asym20_s3	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym20 --seed 3 --run-dir runs/20261009-052100_baseline-asym20-test_s3
+154	baseline-asym20-test	4	baseline-asym20_s4	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym20 --seed 4 --run-dir runs/20261009-052100_baseline-asym20-test_s4
+155	baseline-asym40-test	0	baseline-asym40_s0	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym40 --seed 0 --run-dir runs/20261009-052439_baseline-asym40-test_s0
+156	baseline-asym40-test	1	baseline-asym40_s1	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym40 --seed 1 --run-dir runs/20261009-052439_baseline-asym40-test_s1
+157	baseline-asym40-test	2	baseline-asym40_s2	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym40 --seed 2 --run-dir runs/20261009-052439_baseline-asym40-test_s2
+158	baseline-asym40-test	3	baseline-asym40_s3	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym40 --seed 3 --run-dir runs/20261009-052439_baseline-asym40-test_s3
+159	baseline-asym40-test	4	baseline-asym40_s4	python varyantlar/_k5test/ayristir.py --yontem baseline --kosul asym40 --seed 4 --run-dir runs/20261009-052439_baseline-asym40-test_s4
+160	h02-relabel-sym0-test	0	h02-relabel-sym0_s0	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym0 --seed 0 --run-dir runs/20261009-052820_h02-relabel-sym0-test_s0
+161	h02-relabel-sym0-test	1	h02-relabel-sym0_s1	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym0 --seed 1 --run-dir runs/20261009-052820_h02-relabel-sym0-test_s1
+162	h02-relabel-sym0-test	2	h02-relabel-sym0_s2	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym0 --seed 2 --run-dir runs/20261009-052820_h02-relabel-sym0-test_s2
+163	h02-relabel-sym0-test	3	h02-relabel-sym0_s3	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym0 --seed 3 --run-dir runs/20261009-052820_h02-relabel-sym0-test_s3
+164	h02-relabel-sym0-test	4	h02-relabel-sym0_s4	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym0 --seed 4 --run-dir runs/20261009-052820_h02-relabel-sym0-test_s4
+165	h02-relabel-sym20-test	0	h02-relabel-sym20_s0	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym20 --seed 0 --run-dir runs/20261009-053201_h02-relabel-sym20-test_s0
+166	h02-relabel-sym20-test	1	h02-relabel-sym20_s1	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym20 --seed 1 --run-dir runs/20261009-053201_h02-relabel-sym20-test_s1
+167	h02-relabel-sym20-test	2	h02-relabel-sym20_s2	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym20 --seed 2 --run-dir runs/20261009-053201_h02-relabel-sym20-test_s2
+168	h02-relabel-sym20-test	3	h02-relabel-sym20_s3	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym20 --seed 3 --run-dir runs/20261009-053201_h02-relabel-sym20-test_s3
+169	h02-relabel-sym20-test	4	h02-relabel-sym20_s4	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym20 --seed 4 --run-dir runs/20261009-053201_h02-relabel-sym20-test_s4
+170	h02-relabel-sym40-test	0	h02-relabel-sym40_s0	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym40 --seed 0 --run-dir runs/20261009-053540_h02-relabel-sym40-test_s0
+171	h02-relabel-sym40-test	1	h02-relabel-sym40_s1	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym40 --seed 1 --run-dir runs/20261009-053540_h02-relabel-sym40-test_s1
+172	h02-relabel-sym40-test	2	h02-relabel-sym40_s2	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym40 --seed 2 --run-dir runs/20261009-053540_h02-relabel-sym40-test_s2
+173	h02-relabel-sym40-test	3	h02-relabel-sym40_s3	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym40 --seed 3 --run-dir runs/20261009-053540_h02-relabel-sym40-test_s3
+174	h02-relabel-sym40-test	4	h02-relabel-sym40_s4	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul sym40 --seed 4 --run-dir runs/20261009-053540_h02-relabel-sym40-test_s4
+175	h02-relabel-asym20-test	0	h02-relabel-asym20_s0	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym20 --seed 0 --run-dir runs/20261009-053919_h02-relabel-asym20-test_s0
+176	h02-relabel-asym20-test	1	h02-relabel-asym20_s1	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym20 --seed 1 --run-dir runs/20261009-053919_h02-relabel-asym20-test_s1
+177	h02-relabel-asym20-test	2	h02-relabel-asym20_s2	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym20 --seed 2 --run-dir runs/20261009-053919_h02-relabel-asym20-test_s2
+178	h02-relabel-asym20-test	3	h02-relabel-asym20_s3	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym20 --seed 3 --run-dir runs/20261009-053919_h02-relabel-asym20-test_s3
+179	h02-relabel-asym20-test	4	h02-relabel-asym20_s4	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym20 --seed 4 --run-dir runs/20261009-053919_h02-relabel-asym20-test_s4
+180	h02-relabel-asym40-test	0	h02-relabel-asym40_s0	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym40 --seed 0 --run-dir runs/20261009-054259_h02-relabel-asym40-test_s0
+181	h02-relabel-asym40-test	1	h02-relabel-asym40_s1	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym40 --seed 1 --run-dir runs/20261009-054259_h02-relabel-asym40-test_s1
+182	h02-relabel-asym40-test	2	h02-relabel-asym40_s2	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym40 --seed 2 --run-dir runs/20261009-054259_h02-relabel-asym40-test_s2
+183	h02-relabel-asym40-test	3	h02-relabel-asym40_s3	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym40 --seed 3 --run-dir runs/20261009-054259_h02-relabel-asym40-test_s3
+184	h02-relabel-asym40-test	4	h02-relabel-asym40_s4	python varyantlar/_k5test/ayristir.py --yontem h02-relabel --kosul asym40 --seed 4 --run-dir runs/20261009-054259_h02-relabel-asym40-test_s4
+185	h04-cleanlab-sym0-test	0	h04-cleanlab-sym0_s0	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym0 --seed 0 --run-dir runs/20261009-055316_h04-cleanlab-sym0-test_s0
+186	h04-cleanlab-sym0-test	1	h04-cleanlab-sym0_s1	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym0 --seed 1 --run-dir runs/20261009-055316_h04-cleanlab-sym0-test_s1
+187	h04-cleanlab-sym0-test	2	h04-cleanlab-sym0_s2	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym0 --seed 2 --run-dir runs/20261009-055316_h04-cleanlab-sym0-test_s2
+188	h04-cleanlab-sym0-test	3	h04-cleanlab-sym0_s3	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym0 --seed 3 --run-dir runs/20261009-055316_h04-cleanlab-sym0-test_s3
+189	h04-cleanlab-sym0-test	4	h04-cleanlab-sym0_s4	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym0 --seed 4 --run-dir runs/20261009-055316_h04-cleanlab-sym0-test_s4
+190	h04-cleanlab-sym20-test	0	h04-cleanlab-sym20_s0	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym20 --seed 0 --run-dir runs/20261009-060306_h04-cleanlab-sym20-test_s0
+191	h04-cleanlab-sym20-test	1	h04-cleanlab-sym20_s1	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym20 --seed 1 --run-dir runs/20261009-060306_h04-cleanlab-sym20-test_s1
+192	h04-cleanlab-sym20-test	2	h04-cleanlab-sym20_s2	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym20 --seed 2 --run-dir runs/20261009-060306_h04-cleanlab-sym20-test_s2
+193	h04-cleanlab-sym20-test	3	h04-cleanlab-sym20_s3	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym20 --seed 3 --run-dir runs/20261009-060306_h04-cleanlab-sym20-test_s3
+194	h04-cleanlab-sym20-test	4	h04-cleanlab-sym20_s4	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym20 --seed 4 --run-dir runs/20261009-060306_h04-cleanlab-sym20-test_s4
+195	h04-cleanlab-sym40-test	0	h04-cleanlab-sym40_s0	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym40 --seed 0 --run-dir runs/20261009-061235_h04-cleanlab-sym40-test_s0
+196	h04-cleanlab-sym40-test	1	h04-cleanlab-sym40_s1	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym40 --seed 1 --run-dir runs/20261009-061235_h04-cleanlab-sym40-test_s1
+197	h04-cleanlab-sym40-test	2	h04-cleanlab-sym40_s2	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym40 --seed 2 --run-dir runs/20261009-061235_h04-cleanlab-sym40-test_s2
+198	h04-cleanlab-sym40-test	3	h04-cleanlab-sym40_s3	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym40 --seed 3 --run-dir runs/20261009-061235_h04-cleanlab-sym40-test_s3
+199	h04-cleanlab-sym40-test	4	h04-cleanlab-sym40_s4	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul sym40 --seed 4 --run-dir runs/20261009-061235_h04-cleanlab-sym40-test_s4
+200	h04-cleanlab-asym20-test	0	h04-cleanlab-asym20_s0	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym20 --seed 0 --run-dir runs/20261009-062239_h04-cleanlab-asym20-test_s0
+201	h04-cleanlab-asym20-test	1	h04-cleanlab-asym20_s1	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym20 --seed 1 --run-dir runs/20261009-062239_h04-cleanlab-asym20-test_s1
+202	h04-cleanlab-asym20-test	2	h04-cleanlab-asym20_s2	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym20 --seed 2 --run-dir runs/20261009-062239_h04-cleanlab-asym20-test_s2
+203	h04-cleanlab-asym20-test	3	h04-cleanlab-asym20_s3	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym20 --seed 3 --run-dir runs/20261009-062239_h04-cleanlab-asym20-test_s3
+204	h04-cleanlab-asym20-test	4	h04-cleanlab-asym20_s4	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym20 --seed 4 --run-dir runs/20261009-062239_h04-cleanlab-asym20-test_s4
+205	h04-cleanlab-asym40-test	0	h04-cleanlab-asym40_s0	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym40 --seed 0 --run-dir runs/20261009-063235_h04-cleanlab-asym40-test_s0
+206	h04-cleanlab-asym40-test	1	h04-cleanlab-asym40_s1	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym40 --seed 1 --run-dir runs/20261009-063235_h04-cleanlab-asym40-test_s1
+207	h04-cleanlab-asym40-test	2	h04-cleanlab-asym40_s2	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym40 --seed 2 --run-dir runs/20261009-063235_h04-cleanlab-asym40-test_s2
+208	h04-cleanlab-asym40-test	3	h04-cleanlab-asym40_s3	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym40 --seed 3 --run-dir runs/20261009-063235_h04-cleanlab-asym40-test_s3
+209	h04-cleanlab-asym40-test	4	h04-cleanlab-asym40_s4	python varyantlar/_k5test/ayristir.py --yontem h04-cleanlab --kosul asym40 --seed 4 --run-dir runs/20261009-063236_h04-cleanlab-asym40-test_s4
+210	e01-ep16-sym40	0	baseline-sym40_s0	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym40 --seed 0 --run-dir runs/20261009-070507_e01-ep16-sym40_s0
+211	e01-ep32-sym0	0	baseline-sym0_s0	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym0 --seed 0 --run-dir runs/20261009-070647_e01-ep32-sym0_s0
+212	e01-ep16-sym0	0	baseline-sym0_s0	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym0 --seed 0 --run-dir runs/20261009-070918_e01-ep16-sym0_s0
+213	e01-ep16-sym0	1	baseline-sym0_s1	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym0 --seed 1 --run-dir runs/20261009-071100_e01-ep16-sym0_s1
+214	e01-ep16-sym0	2	baseline-sym0_s2	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym0 --seed 2 --run-dir runs/20261009-071241_e01-ep16-sym0_s2
+215	e01-ep16-sym0	3	baseline-sym0_s3	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym0 --seed 3 --run-dir runs/20261009-071421_e01-ep16-sym0_s3
+216	e01-ep16-sym0	4	baseline-sym0_s4	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym0 --seed 4 --run-dir runs/20261009-071602_e01-ep16-sym0_s4
+217	e01-ep16-sym40	1	baseline-sym40_s1	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym40 --seed 1 --run-dir runs/20261009-071744_e01-ep16-sym40_s1
+218	e01-ep16-sym40	2	baseline-sym40_s2	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym40 --seed 2 --run-dir runs/20261009-071925_e01-ep16-sym40_s2
+219	e01-ep16-sym40	3	baseline-sym40_s3	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym40 --seed 3 --run-dir runs/20261009-072106_e01-ep16-sym40_s3
+220	e01-ep16-sym40	4	baseline-sym40_s4	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul sym40 --seed 4 --run-dir runs/20261009-072247_e01-ep16-sym40_s4
+221	e01-ep16-asym40	0	baseline-asym40_s0	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul asym40 --seed 0 --run-dir runs/20261009-072428_e01-ep16-asym40_s0
+222	e01-ep16-asym40	1	baseline-asym40_s1	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul asym40 --seed 1 --run-dir runs/20261009-072609_e01-ep16-asym40_s1
+223	e01-ep16-asym40	2	baseline-asym40_s2	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul asym40 --seed 2 --run-dir runs/20261009-072751_e01-ep16-asym40_s2
+224	e01-ep16-asym40	3	baseline-asym40_s3	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul asym40 --seed 3 --run-dir runs/20261009-072931_e01-ep16-asym40_s3
+225	e01-ep16-asym40	4	baseline-asym40_s4	python varyantlar/e01-epoch/kos.py --epoch 16 --kosul asym40 --seed 4 --run-dir runs/20261009-073112_e01-ep16-asym40_s4
+226	e01-ep32-sym0	1	baseline-sym0_s1	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym0 --seed 1 --run-dir runs/20261009-073253_e01-ep32-sym0_s1
+227	e01-ep32-sym0	2	baseline-sym0_s2	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym0 --seed 2 --run-dir runs/20261009-073525_e01-ep32-sym0_s2
+228	e01-ep32-sym0	3	baseline-sym0_s3	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym0 --seed 3 --run-dir runs/20261009-073756_e01-ep32-sym0_s3
+229	e01-ep32-sym0	4	baseline-sym0_s4	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym0 --seed 4 --run-dir runs/20261009-074027_e01-ep32-sym0_s4
+230	e01-ep32-sym40	0	baseline-sym40_s0	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym40 --seed 0 --run-dir runs/20261009-074258_e01-ep32-sym40_s0
+231	e01-ep32-sym40	1	baseline-sym40_s1	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym40 --seed 1 --run-dir runs/20261009-074529_e01-ep32-sym40_s1
+232	e01-ep32-sym40	2	baseline-sym40_s2	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym40 --seed 2 --run-dir runs/20261009-074800_e01-ep32-sym40_s2
+233	e01-ep32-sym40	3	baseline-sym40_s3	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym40 --seed 3 --run-dir runs/20261009-075031_e01-ep32-sym40_s3
+234	e01-ep32-sym40	4	baseline-sym40_s4	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul sym40 --seed 4 --run-dir runs/20261009-075302_e01-ep32-sym40_s4
+235	e01-ep32-asym40	0	baseline-asym40_s0	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul asym40 --seed 0 --run-dir runs/20261009-075533_e01-ep32-asym40_s0
+236	e01-ep32-asym40	1	baseline-asym40_s1	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul asym40 --seed 1 --run-dir runs/20261009-075805_e01-ep32-asym40_s1
+237	e01-ep32-asym40	2	baseline-asym40_s2	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul asym40 --seed 2 --run-dir runs/20261009-080037_e01-ep32-asym40_s2
+238	e01-ep32-asym40	3	baseline-asym40_s3	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul asym40 --seed 3 --run-dir runs/20261009-080308_e01-ep32-asym40_s3
+239	e01-ep32-asym40	4	baseline-asym40_s4	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul asym40 --seed 4 --run-dir runs/20261009-080539_e01-ep32-asym40_s4
+240	baseline-c10n-worst	0		python scripts/rakip_kos.py --mod gurultu --kosul c10n-worst --seed 0 --run-dir runs/20261126-222322_baseline-c10n-worst_s0
+241	h02-relabel-c10n-worst	0	baseline-c10n-worst_s0	python varyantlar/h02-relabel/kos.py --kosul c10n-worst --seed 0 --run-dir runs/20261126-222520_h02-relabel-c10n-worst_s0
+242	baseline-c10n-aggre	0		python scripts/rakip_kos.py --mod gurultu --kosul c10n-aggre --seed 0 --run-dir runs/20261126-222658_baseline-c10n-aggre_s0
+243	baseline-c10n-worst	1		python scripts/rakip_kos.py --mod gurultu --kosul c10n-worst --seed 1 --run-dir runs/20261126-222822_baseline-c10n-worst_s1
+244	baseline-c10n-aggre	1		python scripts/rakip_kos.py --mod gurultu --kosul c10n-aggre --seed 1 --run-dir runs/20261126-222949_baseline-c10n-aggre_s1
+245	baseline-c10n-worst	2		python scripts/rakip_kos.py --mod gurultu --kosul c10n-worst --seed 2 --run-dir runs/20261126-223115_baseline-c10n-worst_s2
+246	baseline-c10n-aggre	2		python scripts/rakip_kos.py --mod gurultu --kosul c10n-aggre --seed 2 --run-dir runs/20261126-223242_baseline-c10n-aggre_s2
+247	baseline-c10n-worst	3		python scripts/rakip_kos.py --mod gurultu --kosul c10n-worst --seed 3 --run-dir runs/20261126-223408_baseline-c10n-worst_s3
+248	baseline-c10n-aggre	3		python scripts/rakip_kos.py --mod gurultu --kosul c10n-aggre --seed 3 --run-dir runs/20261126-223533_baseline-c10n-aggre_s3
+249	baseline-c10n-worst	4		python scripts/rakip_kos.py --mod gurultu --kosul c10n-worst --seed 4 --run-dir runs/20261126-223659_baseline-c10n-worst_s4
+250	baseline-c10n-aggre	4		python scripts/rakip_kos.py --mod gurultu --kosul c10n-aggre --seed 4 --run-dir runs/20261126-223824_baseline-c10n-aggre_s4
+251	h02-relabel-c10n-aggre	0	baseline-c10n-aggre_s0	python varyantlar/h02-relabel/kos.py --kosul c10n-aggre --seed 0 --run-dir runs/20261126-223948_h02-relabel-c10n-aggre_s0
+252	h02-relabel-c10n-worst	1	baseline-c10n-worst_s1	python varyantlar/h02-relabel/kos.py --kosul c10n-worst --seed 1 --run-dir runs/20261126-224113_h02-relabel-c10n-worst_s1
+253	h02-relabel-c10n-aggre	1	baseline-c10n-aggre_s1	python varyantlar/h02-relabel/kos.py --kosul c10n-aggre --seed 1 --run-dir runs/20261126-224233_h02-relabel-c10n-aggre_s1
+254	h02-relabel-c10n-worst	2	baseline-c10n-worst_s2	python varyantlar/h02-relabel/kos.py --kosul c10n-worst --seed 2 --run-dir runs/20261126-224351_h02-relabel-c10n-worst_s2
+255	h02-relabel-c10n-aggre	2	baseline-c10n-aggre_s2	python varyantlar/h02-relabel/kos.py --kosul c10n-aggre --seed 2 --run-dir runs/20261126-224510_h02-relabel-c10n-aggre_s2
+256	h02-relabel-c10n-worst	3	baseline-c10n-worst_s3	python varyantlar/h02-relabel/kos.py --kosul c10n-worst --seed 3 --run-dir runs/20261126-224629_h02-relabel-c10n-worst_s3
+257	h02-relabel-c10n-aggre	3	baseline-c10n-aggre_s3	python varyantlar/h02-relabel/kos.py --kosul c10n-aggre --seed 3 --run-dir runs/20261126-224751_h02-relabel-c10n-aggre_s3
+258	h02-relabel-c10n-worst	4	baseline-c10n-worst_s4	python varyantlar/h02-relabel/kos.py --kosul c10n-worst --seed 4 --run-dir runs/20261126-224909_h02-relabel-c10n-worst_s4
+259	h02-relabel-c10n-aggre	4	baseline-c10n-aggre_s4	python varyantlar/h02-relabel/kos.py --kosul c10n-aggre --seed 4 --run-dir runs/20261126-225028_h02-relabel-c10n-aggre_s4
+260	h04-cleanlab-c10n-worst	0	baseline-c10n-worst_s0	python varyantlar/h04-cleanlab/kos.py --kosul c10n-worst --seed 0 --run-dir runs/20261126-225146_h04-cleanlab-c10n-worst_s0
+261	h04-cleanlab-c10n-worst	1	baseline-c10n-worst_s1	python varyantlar/h04-cleanlab/kos.py --kosul c10n-worst --seed 1 --run-dir runs/20261126-225417_h04-cleanlab-c10n-worst_s1
+262	h04-cleanlab-c10n-worst	2	baseline-c10n-worst_s2	python varyantlar/h04-cleanlab/kos.py --kosul c10n-worst --seed 2 --run-dir runs/20261126-225648_h04-cleanlab-c10n-worst_s2
+263	h04-cleanlab-c10n-worst	3	baseline-c10n-worst_s3	python varyantlar/h04-cleanlab/kos.py --kosul c10n-worst --seed 3 --run-dir runs/20261126-225918_h04-cleanlab-c10n-worst_s3
+264	h04-cleanlab-c10n-worst	4	baseline-c10n-worst_s4	python varyantlar/h04-cleanlab/kos.py --kosul c10n-worst --seed 4 --run-dir runs/20261126-230152_h04-cleanlab-c10n-worst_s4
+265	e01-ep32-c10n-worst	0	baseline-c10n-worst_s0	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul c10n-worst --seed 0 --run-dir runs/20261126-230424_e01-ep32-c10n-worst_s0
+266	e01-ep32-c10n-worst	1	baseline-c10n-worst_s1	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul c10n-worst --seed 1 --run-dir runs/20261126-230700_e01-ep32-c10n-worst_s1
+267	e01-ep32-c10n-worst	2	baseline-c10n-worst_s2	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul c10n-worst --seed 2 --run-dir runs/20261126-230934_e01-ep32-c10n-worst_s2
+268	e01-ep32-c10n-worst	3	baseline-c10n-worst_s3	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul c10n-worst --seed 3 --run-dir runs/20261126-231209_e01-ep32-c10n-worst_s3
+269	e01-ep32-c10n-worst	4	baseline-c10n-worst_s4	python varyantlar/e01-epoch/kos.py --epoch 32 --kosul c10n-worst --seed 4 --run-dir runs/20261126-231444_e01-ep32-c10n-worst_s4

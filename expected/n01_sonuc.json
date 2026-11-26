@@ -1,0 +1,157 @@
+{
+ "onkayit": "analiz/faz7/N01_onkayit.md (commit afc872d, 2026-11-26 22:21:32 +0300)",
+ "kosumlar": {
+  "baseline-c10n-worst": [
+   "20261126-222322_baseline-c10n-worst_s0",
+   "20261126-222822_baseline-c10n-worst_s1",
+   "20261126-223115_baseline-c10n-worst_s2",
+   "20261126-223408_baseline-c10n-worst_s3",
+   "20261126-223659_baseline-c10n-worst_s4"
+  ],
+  "baseline-c10n-aggre": [
+   "20261126-222658_baseline-c10n-aggre_s0",
+   "20261126-222949_baseline-c10n-aggre_s1",
+   "20261126-223242_baseline-c10n-aggre_s2",
+   "20261126-223533_baseline-c10n-aggre_s3",
+   "20261126-223824_baseline-c10n-aggre_s4"
+  ],
+  "h02-relabel-c10n-worst": [
+   "20261126-222520_h02-relabel-c10n-worst_s0",
+   "20261126-224113_h02-relabel-c10n-worst_s1",
+   "20261126-224351_h02-relabel-c10n-worst_s2",
+   "20261126-224629_h02-relabel-c10n-worst_s3",
+   "20261126-224909_h02-relabel-c10n-worst_s4"
+  ],
+  "h02-relabel-c10n-aggre": [
+   "20261126-223948_h02-relabel-c10n-aggre_s0",
+   "20261126-224233_h02-relabel-c10n-aggre_s1",
+   "20261126-224510_h02-relabel-c10n-aggre_s2",
+   "20261126-224751_h02-relabel-c10n-aggre_s3",
+   "20261126-225028_h02-relabel-c10n-aggre_s4"
+  ],
+  "h04-cleanlab-c10n-worst": [
+   "20261126-225146_h04-cleanlab-c10n-worst_s0",
+   "20261126-225417_h04-cleanlab-c10n-worst_s1",
+   "20261126-225648_h04-cleanlab-c10n-worst_s2",
+   "20261126-225918_h04-cleanlab-c10n-worst_s3",
+   "20261126-230152_h04-cleanlab-c10n-worst_s4"
+  ],
+  "e01-ep32-c10n-worst": [
+   "20261126-230424_e01-ep32-c10n-worst_s0",
+   "20261126-230700_e01-ep32-c10n-worst_s1",
+   "20261126-230934_e01-ep32-c10n-worst_s2",
+   "20261126-231209_e01-ep32-c10n-worst_s3",
+   "20261126-231444_e01-ep32-c10n-worst_s4"
+  ]
+ },
+ "mu8_worst": {
+  "ort": 20.61,
+  "ga95": [
+   20.2,
+   21.02
+  ],
+  "tohumlar": [
+   20.4,
+   20.49,
+   20.62,
+   21.18,
+   20.37
+  ],
+  "okuma": "ara durum",
+  "kural": "GA üst < 17.60 → sınırlıyor; GA alt > 33.63 → sınırlamıyor; arada → ara durum",
+  "ongoru_bandi": [
+   5.46,
+   33.63
+  ],
+  "bant_icinde": true
+ },
+ "h02_c10n-worst": {
+  "delta": 1.41,
+  "delta_ham": 1.4080000000000026,
+  "ga95": [
+   0.91,
+   1.91
+  ],
+  "p_eslestirilmis": 0.0014710739761836119,
+  "p_welch": 3.4490634168878445e-05,
+  "yon_5te": 5,
+  "tohum_farklari": [
+   1.16,
+   1.44,
+   1.78,
+   1.8,
+   0.86
+  ],
+  "temel_ort": 84.4,
+  "h02_ort": 85.81,
+  "karar": "sürdürüldü",
+  "mu8": 20.61,
+  "gurultu_orani_train45k": 40.27,
+  "ongoru_bandi": [
+   0.3,
+   3.0
+  ],
+  "bant_icinde": true
+ },
+ "h02_c10n-aggre": {
+  "delta": 0.02,
+  "delta_ham": 0.01600000000000268,
+  "ga95": [
+   -0.27,
+   0.3
+  ],
+  "p_eslestirilmis": 0.8847580351572911,
+  "p_welch": 0.9317560592006454,
+  "yon_5te": 2,
+  "tohum_farklari": [
+   -0.02,
+   0.06,
+   0.38,
+   -0.24,
+   -0.1
+  ],
+  "temel_ort": 92.0,
+  "h02_ort": 92.01,
+  "karar": "incelemeye alındı",
+  "mu8": 35.38,
+  "gurultu_orani_train45k": 9.06,
+  "ongoru_bandi": [
+   -0.3,
+   0.8
+  ],
+  "bant_icinde": true
+ },
+ "h04_c10n-worst": {
+  "delta": 1.49,
+  "delta_ham": 1.4920000000000022,
+  "ga95": [
+   1.05,
+   1.94
+  ],
+  "p_eslestirilmis": 0.0007508528465920647,
+  "p_welch": 4.124118266660341e-05,
+  "yon_5te": 5,
+  "tohum_farklari": [
+   1.16,
+   1.76,
+   1.98,
+   1.34,
+   1.22
+  ],
+  "h04_ort": 85.9,
+  "kat": 3.49
+ },
+ "e32_c10n-worst": {
+  "mu32_ort": 66.41,
+  "mu32_ga95": [
+   65.98,
+   66.83
+  ],
+  "val_acc_ort": 76.35,
+  "val_acc_32_eksi_8": -8.06
+ },
+ "ece": {
+  "h02-relabel-c10n-worst": 0.1586,
+  "h02-relabel-c10n-aggre": 0.1995
+ }
+}

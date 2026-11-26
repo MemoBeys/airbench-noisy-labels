@@ -1,0 +1,17 @@
+# uretici: figures/scripts; kanit id'leri: A-TEST-H02-asym40-test_kacak_bird>airplane, A-TEST-H02-asym40-test_kacak_cat>dog, A-TEST-H02-asym40-test_kacak_deer>horse, A-TEST-H02-asym40-test_kacak_dog>cat, A-TEST-H02-asym40-test_kacak_truck>automobile, A-TEST-H04-asym40-test_kacak_bird>airplane, A-TEST-H04-asym40-test_kacak_cat>dog, A-TEST-H04-asym40-test_kacak_deer>horse, A-TEST-H04-asym40-test_kacak_dog>cat, A-TEST-H04-asym40-test_kacak_truck>automobile, A-TEST-baseline-asym40-test_kacak_bird>airplane, A-TEST-baseline-asym40-test_kacak_cat>dog, A-TEST-baseline-asym40-test_kacak_deer>horse, A-TEST-baseline-asym40-test_kacak_dog>cat, A-TEST-baseline-asym40-test_kacak_truck>automobile
+yontem,x,ort,std
+baseline,-0.24,21.9,3.4619
+H02,0.0,15.5,2.6134
+H04,0.24,11.3,2.2616
+baseline,0.76,20.08,3.6711
+H02,1.0,11.66,1.8596
+H04,1.24,10.84,1.4433
+baseline,1.76,18.54,2.5066
+H02,2.0,11.18,1.9499
+H04,2.24,8.34,1.1216
+baseline,2.76,17.76,1.9655
+H02,3.0,11.7,2.7468
+H04,3.24,13.64,1.3088
+baseline,3.76,18.3,2.2226
+H02,4.0,17.9,2.2293
+H04,4.24,14.28,1.5595

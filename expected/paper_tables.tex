@@ -1,0 +1,222 @@
+% Makaledeki tablo ortamları (karşılaştırma için; makale metni dahil değildir)
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{airbench94 replikasyonu: resmî 50k$\to$test10k protokolü, TTA2 ve TTA'sız doğruluk. Literatür satırları aynı koşulda üretilmemiştir; renk kodlaması uygulanmaz.}\label{tab:replikasyon}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X l c c c@{}}
+\toprule
+Kaynak & Donanım & $n$ & TTA2 [\%] & TTA'sız [\%] \\
+\midrule
+airbench94\_muon (README)~\cite{jordan_2024_airbenchrepo}$^{a}$ & A100 & 200 & 94.01 & -- \\
+airbench94 (makalenin 4.~tablosu)~\cite{jordan_2024_airbench}$^{a}$ & A100 & 10\,000 & 94.01\,$\pm$\,0.128 & 93.25 \\
+Bu çalışma: airbench94\_muon, değiştirilmemiş & RTX 3050 & 5 & 93.92\,$\pm$\,0.14 & 93.11\,$\pm$\,0.17 \\
+\midrule
+İç çıpa, sym0: 45k$\to$val5k$^{b}$ & RTX 3050 & 5 & 93.56\,$\pm$\,0.23 & -- \\
+İç çıpa, sym0: 45k$\to$test10k$^{b}$ & RTX 3050 & 5 & 93.75\,$\pm$\,0.16 & -- \\
+\botrule
+\end{tabularx}
+\footnotetext{$^{a}$Literatürden alınmıştır. airbench94\_muon için std bildirilmemiştir; $\pm$0.128 vekili aynı mimarinin TTA'lı yapılandırmasına (makalenin 4.~tablosu, $n=10\,000$) aittir. Replikasyon toleransı $\pm$0.26 puandır (2$\times$vekil std). $^{b}$Gürültü deneylerinin temiz referansı; protokol farklıdır (45k eğitim, 176 adım). Bizim donanım: RTX 3050 Laptop 4\,GB.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Temel reçetenin epoch taraması (val5k/train45k, $n=5$; test kullanılmadı). 8 epoch referanstır; \iyi{mavi kalın}/\kotu{kırmızı eğik} = ona göre anlamlı iyi/kötü.}\label{tab:epoch}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}cccccccc@{}}
+\toprule
+ & & Temiz-val & \multicolumn{2}{c}{Gürültü boşluğu [puan]$^{a}$} & \multicolumn{2}{c}{Ezber $\mu$ [\%]$^{b}$} & Eğitim \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Epoch & Adım & sym0 [\%] & sym40~$\pm$\,SE & asym40~$\pm$\,SE & sym40 & asym40 & [s] \\
+\midrule
+8 & 176 & 93.56\,$\pm$\,0.23 & 6.13\,$\pm$\,0.11 & 7.59\,$\pm$\,0.37 & 5.46\,$\pm$\,0.13 & 33.63\,$\pm$\,1.02 & 25.2 \\
+16 & 352 & \iyi{94.00\,$\pm$\,0.18} & \kotu{8.44\,$\pm$\,0.18} & \kotu{12.81\,$\pm$\,0.33} & \kotu{17.60\,$\pm$\,0.63} & \kotu{67.40\,$\pm$\,1.54} & \kotu{49.3} \\
+32 & 704 & \iyi{94.35\,$\pm$\,0.13} & \kotu{14.71\,$\pm$\,0.27} & \kotu{16.60\,$\pm$\,0.35} & \kotu{47.96\,$\pm$\,0.62} & \kotu{95.55\,$\pm$\,0.44} & \kotu{97.6} \\
+\botrule
+\end{tabular*}
+\footnotetext{Test seti açıldıktan sonra yapılmış, yalnız doğrulama/eğitim kümesinde mekanizma ölçümü; yöntem seçimine girdi değildir. Boşluk dışındaki sütunlar ort.~$\pm$~std. Tohumlar eşleştirilmez, düzeltme yapılmaz. $^{a}$sym0 $-$ koşul temiz-val doğruluğu; $\pm$ iki bağımsız hücre farkının Welch standart hatası (SE); anlamlılık: 8 epoch'a göre değişimin bootstrap \%95 GA'sı 0'ı dışlar. $^{b}$Gürültülü etiketli eğitim örneklerinden TTA'sız tahmini gürültülü etikete uyanların oranı. Diğer sütunlarda anlamlılık: Welch $t$, $p<0.05$. Eğitim süresi sym40 koşumları, RTX 3050 Laptop.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Temiz doğruluk [\%] (ort.~$\pm$~std, $n=5$ tohum) ve temel reçeteye göre fark $\Delta$ [puan]. \iyi{Mavi kalın}/\kotu{kırmızı eğik} = anlamlı iyi/kötü; düz = anlamsız.}\label{tab:ana}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+ & Temel reçete & \multicolumn{3}{c}{H02 (sert öz-yeniden etiketleme)} & \multicolumn{3}{c}{H04 (OOS CL ile temizleme)} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Koşul & Doğr. [\%] & Doğr. [\%] & $\Delta$ & $p$ & Doğr. [\%] & $\Delta$ & $p$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Val5k (temiz etiket; yöntem seçimi bu kümede yapıldı)}} \\
+sym0 & 93.56\,$\pm$\,0.23 & 93.15\,$\pm$\,0.26 & $-$0.41 & 0.104 & 93.28\,$\pm$\,0.26 & $-$0.28 & 0.259 \\
+sym20 & 91.06\,$\pm$\,0.31 & \iyi{91.79\,$\pm$\,0.09} & \iyi{$+$0.72} & 0.028 & 91.57\,$\pm$\,0.15 & $+$0.51 & 0.107 \\
+sym40 & 87.43\,$\pm$\,0.12 & \iyi{89.58\,$\pm$\,0.11} & \iyi{$+$2.15} & $<$0.001 & \iyi{89.29\,$\pm$\,0.19} & \iyi{$+$1.86} & $<$0.001 \\
+asym20 & 91.39\,$\pm$\,0.35 & 91.93\,$\pm$\,0.31 & $+$0.54 & 0.104 & 91.81\,$\pm$\,0.22 & $+$0.42 & 0.152 \\
+asym40 & 85.97\,$\pm$\,0.80 & \iyi{87.87\,$\pm$\,0.65} & \iyi{$+$1.90} & 0.015 & \iyi{88.05\,$\pm$\,0.37} & \iyi{$+$2.08} & 0.017 \\
+\cmidrule(l){1-8}
+GO & 88.96\,$\pm$\,0.26 & \iyi{90.29\,$\pm$\,0.23} & \iyi{$+$1.33} & $<$0.001 & \iyi{90.18\,$\pm$\,0.08} & \iyi{$+$1.22} & $<$0.001 \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Test10k (kilitli; bir kez değerlendirildi)}} \\
+sym0 & 93.75\,$\pm$\,0.16 & \kotu{93.42\,$\pm$\,0.11} & \kotu{$-$0.33} & 0.007 & 93.64\,$\pm$\,0.16 & $-$0.11 & 0.318 \\
+sym20 & 91.18\,$\pm$\,0.29 & \iyi{92.28\,$\pm$\,0.04} & \iyi{$+$1.10} & 0.004 & \iyi{91.87\,$\pm$\,0.12} & \iyi{$+$0.69} & 0.026 \\
+sym40 & 88.10\,$\pm$\,0.20 & \iyi{90.17\,$\pm$\,0.16} & \iyi{$+$2.07} & $<$0.001 & \iyi{89.55\,$\pm$\,0.17} & \iyi{$+$1.44} & 0.002 \\
+asym20 & 91.72\,$\pm$\,0.13 & \iyi{92.27\,$\pm$\,0.05} & \iyi{$+$0.55} & 0.004 & \iyi{92.15\,$\pm$\,0.12} & \iyi{$+$0.44} & 0.014 \\
+asym40 & 85.78\,$\pm$\,0.36 & \iyi{88.21\,$\pm$\,0.44} & \iyi{$+$2.43} & 0.001 & \iyi{88.41\,$\pm$\,0.53} & \iyi{$+$2.63} & 0.003 \\
+\cmidrule(l){1-8}
+GO & 89.20\,$\pm$\,0.14 & \iyi{90.73\,$\pm$\,0.15} & \iyi{$+$1.54} & $<$0.001 & \iyi{90.49\,$\pm$\,0.16} & \iyi{$+$1.30} & $<$0.001 \\
+\botrule
+\end{tabular*}
+\footnotetext{$p$: eşleştirilmiş $t$ ve Welch $t$ değerlerinin büyüğü; koşul satırlarında Holm-5 (hipotezin beş koşulu) düzeltmeli, GO (birincil uç nokta) düzeltmesiz. Anlamlı = iki test de $p<0.05$ (sürdürme kararı da bunu arar); $<$0.001 değerleri $t$ testlerinin normallik varsayımına dayanır (Bölüm~\ref{sec:kurulum}). $\Delta$ yuvarlanmamış ortalamalardan hesaplanmıştır. sym0 = temiz veri. GO: sym20, sym40, asym20, asym40'ın tohum başına ortalaması. Val ve test modelleri bağımsız eğitimlerdir.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Son eğitim kümesinin muhasebesi (train45k, val koşumları, 5 tohum ort.; oranlar [\%]). Renk: kalan gürültü girişe göre \iyi{düşük}/\kotu{yüksek} (5/5 tohumda); tanı satırları renksiz.}\label{tab:muhasebe}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccccc@{}}
+\toprule
+ & Giriş & \multicolumn{2}{c}{H02} & \multicolumn{6}{c}{H04} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-10}
+Koşul & gürültü & değişen & kalan & atılan & $P$ & $R$ & kalan & $n_\mathrm{kalan}$ & adım \\
+\midrule
+sym0 & 0.00 & 0.70 & \kotu{0.70} & 0.72 & -- & -- & 0.00 & 44\,676 & 176 \\
+sym20 & 20.00 & 20.71 & \iyi{4.25} & 21.08 & 0.868 & 0.915 & \iyi{2.16} & 35\,514 & 136 \\
+sym40 & 40.00 & 40.57 & \iyi{8.42} & 40.10 & 0.912 & 0.914 & \iyi{5.74} & 26\,954 & 104 \\
+asym20 & 10.00 & 9.31 & \iyi{3.64} & 10.33 & 0.776 & 0.801 & \iyi{2.21} & 40\,350 & 160 \\
+asym40 & 20.00 & 16.55 & \iyi{9.89} & 18.44 & 0.806 & 0.743 & \iyi{6.30} & 36\,704 & 144 \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{Dedektör tanısı: aynı filtre, örneklem-içi TTA2 olasılıkları (eğitimsiz, renksiz)$^{a}$}} \\
+sym40 & 40.00 & -- & -- & -- & 0.980 & 0.766 & 13.64 & -- & -- \\
+asym40 & 20.00 & -- & -- & -- & 0.868 & 0.459 & 12.10 & -- & -- \\
+\botrule
+\end{tabular*}
+\footnotetext{Değişen: H02'nin etiketini değiştirdiği örnek oranı; kalan: son eğitim kümesinde gerçek etiketten farklı etiket oranı; $P$/$R$: cleanlab bayraklarının gerçek gürültüye göre kesinlik/duyarlılığı (sym0'da tanımsız). Temel reçete 176 adım eğitir. Temiz etiket yalnız değerlendiricide okunur. $^{a}$Eğitimli karşılığı koşulmadı; OOS satırlarıyla kıyas içindir.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Ablasyon: ebeveyne göre doğruluk farkı $\Delta$ [puan] ve maliyet (temel reçete eğitiminin katı). \iyi{Mavi kalın}/\kotu{kırmızı eğik} = anlamlı iyi/kötü.}\label{tab:ablasyon}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X l c c c c c@{}}
+\toprule
+ & & \multicolumn{2}{c}{$\Delta$GO} & \multicolumn{2}{c}{$\Delta$sym0} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Değişiklik & Ebeveyn & Val & Test & Val & Test & Maliyet [$\times$] \\
+\midrule
++ sert öz-yeniden etiketleme: bir etiketleme adımı, iki eğitim koşusu (H02) & temel & \iyi{$+$1.33} & \iyi{$+$1.54} & $-$0.41 & \kotu{$-$0.33} & 2.00 \\
++ $K=4$ OOS CL ile işaretle-at ve yeniden eğit (H04) & temel & \iyi{$+$1.22} & \iyi{$+$1.30} & $-$0.28 & $-$0.11 & 3.63 \\
+Yeniden etiketle $\to$ at ve örneklem-içi $\to$ OOS dedektör (H04)$^{a}$ & H02 & $-$0.11 & \kotu{$-$0.24} & $+$0.13 & $+$0.22 & 3.63 \\
+H02, temiz veri bedeli, $n=10$ tohum (D01)$^{b}$ & temel & -- & -- & $-$0.24 & -- & 2.00 \\
+\botrule
+\end{tabularx}
+\footnotetext{Anlamlı = eşleştirilmiş ve Welch $t$ ikisi de $p<0.05$; $\Delta$GO düzeltmesiz (birincil uç nokta), $\Delta$sym0 Holm-5 (hipotezin beş koşulu), D01 tek ölçüm, düzeltmesiz. Maliyet: 4 gürültülü koşulda algoritmik eğitim süresinin temel reçeteye oranı (ortalama). $^{a}$İki fark birlikte değişir; tek değişkenli ayrım yapılmadı. $^{b}$Tohum 0--9; diğer satırlar tohum 0--4.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Öğretmen kalitesi (örneklem-içi ve OOS argmax), H02--H04 işaret örtüşmesi ve gürültülü-val ile seçim (keşifsel, ön-kayıtsız; train45k/val5k, $n=5$). Renk: örneklem-içine göre anlamlı \iyi{iyi}/\kotu{kötü}.}\label{tab:ogretmen}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Kalan [\%]$^{a}$} & \multicolumn{2}{c}{Bozulan$^{b}$} & \multicolumn{2}{c}{Örtüşme [\%]$^{c}$} & \multicolumn{3}{c}{Val5k ile sıralama$^{d}$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-10}
+Koşul & $\rho_\mathrm{in}$ & $\rho_\mathrm{OOS}$ & in & OOS & $\cap$/H04 & Jaccard & temiz & gürültülü & tohum \\
+\midrule
+sym0 & 0.70 & \kotu{7.24} & 313 & \kotu{3\,257} & 32.7 & 20.0 & T${>}$H04${>}$H02 & T${>}$H04${>}$H02 & 5/5 \\
+sym20 & 4.25 & \kotu{10.05} & 808 & \kotu{3\,624} & 89.7 & 82.7 & H02${>}$H04${>}$T & H02${>}$H04${>}$T & 3/5 \\
+sym40 & 8.42 & \kotu{13.49} & 1\,165 & \kotu{3\,673} & 93.2 & 86.4 & H02${>}$H04${>}$T & H02${>}$H04${>}$T & 4/5 \\
+asym20 & 3.64 & \kotu{9.48} & 634 & \kotu{3\,598} & 77.3 & 68.5 & H02${>}$H04${>}$T & H04${>}$H02${>}$T & 3/5 \\
+asym40 & 9.89 & \kotu{16.32} & 1\,407 & \kotu{4\,710} & 76.0 & 66.8 & H04${>}$H02${>}$T & H02${>}$T${>}$H04 & 0/5 \\
+\cmidrule(l){1-10}
+GO & -- & -- & -- & -- & -- & -- & H02${>}$H04${>}$T & H02${>}$H04${>}$T & 3/5 \\
+\botrule
+\end{tabular*}
+\footnotetext{Yalnız ölçüm: OOS argmax ile yeniden etiketlenmiş kümeyle eğitim koşulmadı; OOS tahminleri H04'ün $K=4$ kat öğretmenlerinden (33\,750 örnek, 128 adım), örneklem-içi tahminler H02'nin öğretmeninden (45\,000 örnek, 176 adım). Anlamlı = eşleştirilmiş ve Welch $t$ ikisi de $p<0.05$ (Holm-5, beş koşul). $^{a}$Kalan gürültü $\rho$: argmax etiketin gerçek etiketten farklı olduğu eğitim örneği oranı ($\rho_\mathrm{in}$ = H02'nin eğitim kümesi). $^{b}$Doğru etiketi yanlışa çevrilen örnek sayısı (in: örneklem-içi). $^{c}$$\cap$/H04: H04 bayraklarından H02'nin de değiştirdiği pay; Jaccard: iki kümenin kesişim/birleşim oranı. $^{d}$Ortalama temiz/gürültülü val5k doğruluğuna göre büyükten küçüğe sıra (T: temel reçete); tohum: üç yöntemin tam sırasının iki val kümesinde aynı olduğu tohum sayısı.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Başarısız denemeler ve elenen strateji (val5k, $n=5$). Renk: referansa göre anlamlı \iyi{iyi}/\kotu{kötü}; maliyet temel reçete eğitiminin katı.}\label{tab:basarisiz}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.45cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X c c l@{}}
+\toprule
+Deneme & Tek fark & Ölçüt (val) & Değer ($p$) & Maliyet [$\times$] & Karar \\
+\midrule
+H01 & LS 0.2 $\to$ 0 & $\Delta$GO & $+$0.02 (0.905) & 1.00 & bırakıldı \\
+ & & $\Delta$boşluk$^{a}$ & $-$0.22 (0.490) & & \\
+H03 & + ileri kayıp düzeltmesi, $\hat{T}$ gürültülü veriden & $\Delta$asym40 & \kotu{$-$1.30 (0.018)} & 1.00 & bırakıldı \\
+ & & köpek doğruluğu [\%], asym40 & \begin{tabular}[t]{@{}c@{}}71.2 $\to$ 41.4\\(iki tepeli)$^{b}$\end{tabular} & & \\
+H05 & H02'de sert $\to$ yumuşak hedef & $\Delta$sym40 (H02'ye göre) & \kotu{$-$0.76 (0.001)} & 2.00 & kapatıldı$^{c}$ \\
+ & & $\Delta$sym0 (H02'ye göre) & $+$0.08 (0.564) & & \\
+Erken durdurma & kehanet: temiz-val tepe epoch'u & en büyük başlık [puan], asym40 & $+$0.13\,$\pm$\,0.29 & -- & elendi$^{d}$ \\
+ & gürültülü-val ile seçim & seçim $-$ son [puan], sym40 & $-$0.08\,$\pm$\,0.19 & & \\
+\botrule
+\end{tabularx}
+\footnotetext{$p$: eşleştirilmiş ve Welch $t$'nin büyüğü; anlamlı = ikisi de $p<0.05$. H05 satırları Holm-2 (hipotezin iki koşulu) düzeltmeli; H01 $\Delta$GO (birincil uç nokta), $\Delta$boşluk ve tek koşullu H03 düzeltmesiz. $^{a}$(sym0$-$GO) boşluğunun temel reçeteye göre değişimi (Tablo~\ref{tab:epoch} ile aynı kural; ön-kayıt aynı ölçütü ters işaretle tanımlar); ön-kayıtlı öldürme ölçütü. $^{b}$Tohum değerleri 17.0, 95.4, 94.6, 0.0, 0.0; kedi$\leftrightarrow$köpek takası. $^{c}$Yararsızlık (futility) gerekçesiyle kapatıldı, GO ölçülmedi. $^{d}$Ön-kayıt yazılmadı; diğer koşullarda başlık 0.00.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Deney turları: hipotez ve ölçümler, kayıtlı koşum sayısı ve ön-kayıtlı kurala göre karar.}\label{tab:ek-tur}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.24\textwidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Tur & Hipotez/ölçüm & Koşum & Karar \\
+\midrule
+0 & Replikasyon (resmî protokol) ve temel reçetenin gürültü matrisi (6 koşul $\times$ 5 tohum) & 39 (35 tam; 4 duman/ön-uçuş) & Replikasyon tolerans içinde \\
+1 & H01, H02, H03 (yararsızlık denetimi: yalnız asym40) & 62 (H01 25, H02 25, H03 5; 7 duman/ön-uçuş) & H01 bırakıldı; H02 incelemeye alındı, sonraki tur için koşullu taban; H03 bırakıldı \\
+2 & H04, H05 (yararsızlık denetimi: sym0 ve sym40), D01 (sym0, tohum 5--9) & 50 (H04 25, H05 10, D01 10; 5 duman/ön-uçuş) & H04 sürdürüldü; H05 incelemeye alındı, yararsızlık gerekçesiyle kapatıldı; D01 bedel saptanamadı \\
+Test & Temel reçete, H02, H04; 5 koşul $\times$ 5 tohum, bir kez & 90 (15 grup, 75 tohum sonucu) & Eş-kazanan H02 ve H04 (karar testten önce) \\
+E01 & Epoch taraması: 16 ve 32 epoch $\times$ sym0, sym40, asym40 $\times$ 5 tohum (test sonrası, yalnız val5k) & 32 (30 tam; 2 duman) & Hipotez desteklendi; büyüklük ön-kayıtlı bandı aştı \\
+\botrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{2pt}
+\caption{Test10k'da GO farkı [puan] için üç güven aralığı ve tohum düzeyinde dağılım denetimleri (ön-kayıtsız).}\label{tab:ek-go}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+ & & \multicolumn{3}{c}{\%95 GA} & & & & \\
+\cmidrule(lr){3-5}
+Kıyas & $\Delta$ & tohum ($t$) & görüntü & tohum$\times$görüntü & yön & $d_z$ & $p_\mathrm{SW}$ & $p_\mathrm{iç}$ \\
+\midrule
+H02 $-$ temel & $+$1.54 & [1.26, 1.82] & [1.40, 1.67] & [1.31, 1.78] & 5/5 & $+$6.85 & 0.217 & 0.0625 \\
+H04 $-$ temel & $+$1.30 & [1.02, 1.58] & [1.16, 1.44] & [1.06, 1.55] & 5/5 & $+$5.85 & 0.911 & 0.0625 \\
+H04 $-$ H02 & $-$0.24 & [$-$0.40, $-$0.07] & [$-$0.35, $-$0.12] & [$-$0.42, $-$0.06] & 5/5 & $-$1.79 & 0.177 & 0.0625 \\
+\botrule
+\end{tabular*}
+\footnotetext{Yön: farkın işaretinin ortalamayla aynı olduğu tohum sayısı. $d_z$: ortalama farkın fark standart sapmasına oranı. $p_\mathrm{SW}$: eşleştirilmiş farklarda Shapiro--Wilk; $p_\mathrm{iç}$: iki yönlü kesin işaret-çevirme. Görüntü ve iki yönlü bootstrap: 10\,000 tekrar, yüzdelik aralık.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{2pt}
+\caption{Test10k'da koşul düzeyinde görüntü bootstrap GA'sı [puan] ve örnek düzeyinde McNemar testleri (ön-kayıtsız).}\label{tab:ek-kosul}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llccccc@{}}
+\toprule
+Kıyas & Ölçü & sym0 & sym20 & sym40 & asym20 & asym40 \\
+\midrule
+H02 $-$ temel & $\Delta$ & $-$0.33 & $+$1.10 & $+$2.07 & $+$0.55 & $+$2.43 \\
+ & görüntü GA & [$-$0.48, $-$0.17] & [0.90, 1.30] & [1.82, 2.31] & [0.33, 0.76] & [2.16, 2.70] \\
+ & McNemar & 2/5 (0/5) & 5/5 (5/5) & 5/5 (5/5) & 3/5 (5/5) & 5/5 (5/5) \\
+ & $p_\mathrm{SW}$ & 0.790 & 0.005 & 0.886 & 0.322 & 0.511 \\
+\addlinespace
+H04 $-$ temel & $\Delta$ & $-$0.11 & $+$0.69 & $+$1.44 & $+$0.44 & $+$2.63 \\
+ & görüntü GA & [$-$0.27, 0.06] & [0.49, 0.90] & [1.20, 1.69] & [0.22, 0.66] & [2.33, 2.92] \\
+ & McNemar & 0/5 (2/5) & 4/5 (5/5) & 5/5 (5/5) & 2/5 (5/5) & 5/5 (5/5) \\
+ & $p_\mathrm{SW}$ & 0.907 & 0.162 & 0.141 & 0.344 & 0.245 \\
+\addlinespace
+H04 $-$ H02 & $\Delta$ & $+$0.22 & $-$0.41 & $-$0.62 & $-$0.11 & $+$0.20 \\
+ & görüntü GA & [0.05, 0.38] & [$-$0.60, $-$0.22] & [$-$0.84, $-$0.41] & [$-$0.30, 0.08] & [$-$0.05, 0.44] \\
+ & McNemar & 1/5 (5/5) & 3/5 (0/5) & 5/5 (0/5) & 0/5 (0/5) & 1/5 (3/5) \\
+ & $p_\mathrm{SW}$ & 0.306 & 0.911 & 0.174 & 0.399 & 0.438 \\
+\botrule
+\end{tabular*}
+\footnotetext{McNemar: $p<0.05$ olan tohum sayısı / 5 (parantez içinde: uyuşmayan örneklerde yöntemin lehine olan tohum sayısı; H04 $-$ H02 satırında H04 lehine). $p_\mathrm{SW}$: eşleştirilmiş tohum farklarında Shapiro--Wilk.}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{2pt}
+\caption{CIFAR-10N pilotu: ezber $\mu$ [\%], temel reçetenin val5k doğruluğu [\%] ve temel reçeteye göre fark $\Delta$ [puan] (ort.\ ve \%95 GA, $n=5$). \iyi{Mavi kalın} = anlamlı iyi (iki test de $p<0.05$); düz = anlamsız.}\label{tab:ek-cifarn}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Etiket & hatalı & $\mu_8$ & temel & H02 $\Delta$ & H04 $\Delta$ ($\kappa$) & $\mu_{32}$ \\
+\midrule
+\emph{worst} & 40.27 & 20.61 [20.20, 21.02] & 84.40 & \iyi{$+$1.41} [0.91, 1.91] & \iyi{$+$1.49} [1.05, 1.94] (3.49) & 66.41 [65.98, 66.83] \\
+\emph{aggre} & 9.06 & 35.38 [34.65, 36.12] & 92.00 & $+$0.02 [$-$0.27, 0.30] & --- & --- \\
+\botrule
+\end{tabular*}
+\footnotetext{Hatalı: train45k'de insan etiketinin temiz etiketten farklı olduğu örneklerin yüzdesi. $\kappa$: temel reçeteye göre algoritmik eğitim süresi. $\mu_{32}$: 32 epoch, yalnız val koşumu. ---: koşulmadı.}
+\end{table}

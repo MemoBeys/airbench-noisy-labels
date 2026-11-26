@@ -1,0 +1,8 @@
+# uretici: figures/scripts; kanit id'leri: A-TEST-H02-GO-acc, A-TEST-H04-GO-acc, A-TEST-baseline-GO-acc, A-VAL-H02-GO-acc, A-VAL-H04-GO-acc, A-VAL-baseline-GO-acc, MAL-H02-GO-kat, MAL-H04-GO-kat
+kume,yontem,kat,kat_alt,kat_ust,go,ga
+test,baseline,1.0,0.0,0.0,89.195,0.174
+test,H02,2.0,0.0,0.0,90.7325,0.1855
+test,H04,3.627,0.177,0.133,90.4945,0.2008
+val,baseline,1.0,0.0,0.0,88.963,0.3177
+val,H02,2.0,0.0,0.0,90.292,0.29
+val,H04,3.627,0.177,0.133,90.182,0.0947

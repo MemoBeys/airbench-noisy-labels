@@ -1,0 +1,7 @@
+ws/data/
+ws/rakip/
+ws/runs/
+ws/sonuclar/
+__pycache__/
+*.pyc
+paper_analysis/**/out/
