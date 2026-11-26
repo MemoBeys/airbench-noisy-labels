@@ -93,8 +93,11 @@ for k in KOS:
         L.append(f"\\draw[black!35, line width=0.4pt] (0,{y_alt + 0.02:.3f}) -- ({W:.3f},{y_alt + 0.02:.3f});")
     y = y_alt - 0.12
 L.append("\\end{tikzpicture}}")
-L.append("\\caption{Gerçek train45k görüntüleri üzerinde H02 ve H04 kararları (tohum 0, val koşumları); hücre başlığı popülasyon büyüklüğüdür "
-         "(train45k içindeki pay). Her (koşul, kategori) popülasyonundan sabit tohumla rastgele 6 örnek çekilmiştir.}\\label{fig:nitel}")
+L.append("\\caption{" + etk("Gerçek train45k görüntüleri üzerinde H02 ve H04 kararları (tohum 0, val koşumları); hücre başlığı popülasyon büyüklüğüdür "
+         "(train45k içindeki pay). Her (koşul, kategori) popülasyonundan sabit tohumla rastgele 6 örnek çekilmiştir.",
+         "H02 and H04 decisions on real train45k images (seed 0, val runs); the cell header gives the population size "
+         "(share within train45k). From each (condition, category) population, 6 examples were drawn at random with a fixed seed.")
+         + "}\\label{fig:nitel}")
 L.append("\\end{figure}")
 open(f"{FIG}/f6_nitel_panel.tex", "w").write("\n".join(L) + "\n")
 print("yazıldı:", f"{FIG}/f6_nitel_panel.tex", "karo 48; kanıt id", len(set(ids)))
