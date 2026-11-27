@@ -50,7 +50,7 @@ L = [r"\section{Tamamlayıcı istatistiksel çözümlemeler (ön-kayıtsız)}\la
 
 # Tablo B1: GO
 L += [r"\begin{table}[!htbp]", r"\centering\footnotesize\setlength{\tabcolsep}{2pt}",
-      r"\caption{Test10k'da GO farkı [puan] için üç güven aralığı ve tohum düzeyinde dağılım denetimleri (ön-kayıtsız).}\label{tab:ek-go}",
+      r"\caption{Test10k'da gürültülü-koşul ortalaması (GO) farkı [puan] için üç güven aralığı (GA) ve tohum düzeyinde dağılım denetimleri (ön-kayıtsız).}\label{tab:ek-go}",
       r"\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}", r"\toprule",
       r" & & \multicolumn{3}{c}{\%95 GA} & & & & \\", r"\cmidrule(lr){3-5}",
       r"Kıyas & $\Delta$ & tohum ($t$) & görüntü & tohum$\times$görüntü & yön & $d_z$ & $p_\mathrm{SW}$ & $p_\mathrm{iç}$ \\",

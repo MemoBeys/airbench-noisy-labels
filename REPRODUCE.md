@@ -219,4 +219,4 @@ All commands from the repository root after the quick start in `README.md`. `ver
 | N01 Ek D p | `eşleştirilmiş $p=0.0015$, Welch $p<0.001$; beş tohumun beşinde` |
 | N01 Ek D 32-8 | `8 epoch'a göre 8.06 puan düşer` |
 | N01 karar H02 worst | `sürdürülmüştür` |
-| N01 ezber okuma | `ön-kayıtlı okuma ara durumdur` |
+| N01 ezber okuma | `ön-kayıtlı okuma kuralına göre sonuç ara durumdur` |

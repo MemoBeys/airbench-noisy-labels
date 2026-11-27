@@ -729,8 +729,8 @@ iddia("N01 Ek D p", "eşleştirilmiş $p=0.0015$, Welch $p<0.001$; beş tohumun 
 iddia("N01 Ek D 32-8", "8 epoch'a göre 8.06 puan düşer", f"8 epoch'a göre {hu(-w['v32_eksi_v8'], 2)} puan düşer")
 iddia("N01 karar H02 worst", "sürdürülmüştür",
       "sürdürülmüştür" if (w['h02_d'] >= 0.3 and w['p_es'] < 0.05 and w['p_w'] < 0.05 and w['yon'] == 5) else "KARAR FARKLI")
-iddia("N01 ezber okuma", "ön-kayıtlı okuma ara durumdur",
-      "ön-kayıtlı okuma " + ("ara durumdur" if not (w['mu8_ga'][1] < 17.60 or w['mu8_ga'][0] > 33.63) else "FARKLI"))
+iddia("N01 ezber okuma", "ön-kayıtlı okuma kuralına göre sonuç ara durumdur",
+      "ön-kayıtlı okuma kuralına göre sonuç " + ("ara durumdur" if not (w['mu8_ga'][1] < 17.60 or w['mu8_ga'][0] > 33.63) else "FARKLI"))
 
 # hero Şekil 1: sym40 H02 karar oranları (5 tohum) ve eşit hesap paneli (val5k, sym40/asym40 ortalaması)
 hz = {"duzeltti": [], "kacirdi": [], "bozdu": []}
