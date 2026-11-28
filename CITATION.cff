@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "airbench94 under label noise: reproduction code"
+authors:
+  - family-names: "YIGIT"
+    given-names: "Mehmet"
+    affiliation: "Ostim Technical University"
+    orcid: "https://orcid.org/0009-0007-1138-6171"
+  - family-names: "YONCACI"
+    given-names: "Ilker"
+    affiliation: "Ostim Technical University"
+    orcid: "https://orcid.org/0009-0005-4263-9632"
+license: MIT
+repository-code: "<GITHUB_URL>"
